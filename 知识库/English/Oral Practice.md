@@ -11,7 +11,7 @@ source: "笔记整理"
 
 ## 摘要
 
-本文整理 58 个常用口语开头句型，并为每个句型标注**连读音标**（完整读音）、**例句**（真实语境用法）和**声音序列**（逐音节拆解连读/弱读/同化等自然语音现象）。连读是口语流利的核心：辅音结尾后接元音要连读（如 "done" → "d" 与下词元音相连）、虚词弱读（do/to/am → /də//tə//əm/）、相邻音同化（don't you → /tʃ/）。掌握这些句型既能在对话中自然开口，也能让发音更接近母语者。
+本文整理 84 个常用口语开头句型，并为每个句型标注**连读音标**（完整读音）、**例句**（真实语境用法）和**声音序列**（逐音节拆解连读/弱读/同化等自然语音现象）。连读是口语流利的核心：辅音结尾后接元音要连读（如 "done" → "d" 与下词元音相连）、虚词弱读（do/to/am → /də//tə//əm/）、相邻音同化（don't you → /tʃ/）。掌握这些句型既能在对话中自然开口，也能让发音更接近母语者。
 
 > [!info] 连读三大现象
 > - **连读（Linking）**：辅音结尾 + 元音开头 → 拼读成一组，如 `got a` → `/ɡɑːtə/`
@@ -45,7 +45,7 @@ source: "笔记整理"
 | 较流利、覆盖多数场景 | 500–1000 个 |
 
 > [!success] 学习路线
-> 先磨好 **44 个音素** + 10 来个核心连读规则（本笔记 58 个句型即是典型）→ 再把高频句型滚到 **300–500 个**，口语即可"正常交流"。之后主要靠输入量自然扩展。
+> 先磨好 **44 个音素** + 10 来个核心连读规则（本笔记 84 个句型即是典型）→ 再把高频句型滚到 **300–500 个**，口语即可"正常交流"。之后主要靠输入量自然扩展。
 
 ## 核心连读规则（10 条）
 
@@ -65,74 +65,102 @@ source: "笔记整理"
 | 10  | **h 脱落**        | 词首 h 在句中不发音            | `what have you` → /wʌtəvju/                                     |
 
 > [!note] 用法提示
-> 下面 58 个句型已逐一标注"涉及规则"，练习时按规则编号回查本表，理解"现象背后的机制"比死记读音更有效。
+> 下面 84 个句型已逐一标注"涉及规则"，练习时按规则编号回查本表，理解"现象背后的机制"比死记读音更有效。
 
 ## 句型速查
 
-| #   | 句型                                           | 连读读音                  | 语音要点           |
-| --- | -------------------------------------------- | --------------------- | -------------- |
-| 1   | [What have you done](#1-what-have-you-done)  | `/ˈwʌt əv jə dʌn/`    | 弱读 + 连读        |
-| 2   | [What do you](#2-what-do-you)                | `/ˈwʌdəjə/`           | 弱读 + 同化        |
-| 3   | [How am I going to](#3-how-am-i-going-to)    | `/haʊ əmaɪ ˈɡʌnə/`    | gonna 缩合       |
-| 4   | [What am I going to](#4-what-am-i-going-to)  | `/wʌt əmaɪ ˈɡʌnə/`    | gonna 缩合       |
-| 5   | [Why don't you](#5-why-dont-you)             | `/waɪ ˈdoʊntʃu/`      | `/t/`+`/j/` 同化 |
-| 6   | [Do you mind if I/we](#6-do-you-mind-if-iwe) | `/dəˈjuː maɪnd ɪfaɪ/` | 弱读 + 连读        |
-| 7   | [I have got a](#7-i-have-got-a)              | `/aɪv ˈɡɑːtə/`        | 缩略 + 连读        |
-| 8   | [She has got a](#8-she-has-got-a)            | `/ʃiːz ˈɡɑːtə/`       | 缩略 + 连读        |
-| 9   | [He has got a](#9-he-has-got-a)              | `/hiːz ˈɡɑːtə/`       | 缩略 + 连读        |
-| 10  | [There must have been a](#10-there-must-have-been-a) | `/ðər ˈmʌstəv bɪnə/` | h 脱落 + 弱读      |
-| 11  | [Have you ever thought about](#11-have-you-ever-thought-about) | `/həv jəˈevər ˈθɔːt əˈbaʊt/` | 弱读 + 滑音 + 连读 |
-| 12  | [Don't you have to](#12-dont-you-have-to) | `/ˈdoʊntʃu ˈhæftə/` | 同化 + 弱读        |
-| 13  | [I'll have a](#13-ill-have-a) | `/aɪl ˈhævə/` | 缩约 + 连读        |
-| 14  | [If I were you, I would](#14-if-i-were-you-i-would) | `/ɪf aɪ wɜː juː aɪd/` | 连读 + 缩约        |
-| 15  | [Is this your](#15-is-this-your) | `/ɪz ðɪs jɔː/` | 同化 + 弱读        |
-| 16  | [Is that your](#16-is-that-your) | `/ɪz ðæt jɔː/` | 同化 + 弱读        |
-| 17  | [This isn't a](#17-this-isnt-a) | `/ðɪs ˈɪzənə/` | 省音 + 连读        |
-| 18  | [This isn't about](#18-this-isnt-about) | `/ðɪs ˈɪzənəˈbaʊt/` | 省音 + 失爆        |
-| 19  | [I'll do whatever I can](#19-ill-do-whatever-i-can) | `/aɪl duː wʌˈtevər aɪ kæn/` | 缩约 + 连读 r       |
-| 20  | [I'll do everything in my power](#20-ill-do-everything-in-my-power) | `/aɪl duː ˈevriθɪŋ ɪn maɪ ˈpaʊər/` | 缩约 + 连读        |
-| 21  | [I was wondering if you/I/we](#21-i-was-wondering-if-youiwe) | `/aɪ wəz ˈwʌndərɪŋ ɪf juː/` | 弱读 + 连读        |
-| 22  | [I wonder if you/I/we](#22-i-wonder-if-youiwe) | `/aɪ ˈwʌndər ɪf juː/` | 弱读 + 连读 r      |
-| 23  | [If you have any questions](#23-if-you-have-any-questions) | `/ɪf jə hæv ˈeni ˈkwestʃənz/` | 弱读 + 连读        |
-| 24  | [if any questions](#24-if-any-questions) | `/ɪf ˈeni ˈkwestʃənz/` | 连读 + 弱读        |
-| 25  | [I'm glad that you](#25-im-glad-that-you) | `/aɪm glæd jə/` | 省音 + 弱读        |
-| 26  | [Tell me about](#26-tell-me-about) | `/tel mi əˈbaʊt/` | 连读 + 失爆        |
-| 27  | [Tell me more about](#27-tell-me-more-about) | `/tel mi mɔːr əˈbaʊt/` | 连读 r + 失爆     |
-| 28  | [I'm up for](#28-im-up-for) | `/aɪˈmʌ fɔːr/` | 缩约 + 连读 + 失爆 + 连读 r |
-| 29  | [I'm sorry to](#29-im-sorry-to) | `/əm ˈsɑːri də/` | 弱读 + 连读 + 浊化 |
-| 30  | [I'm not gonna](#30-im-not-gonna) | `/əm nɑː ˈɡʌnə/` | 弱读 + 省音 + gonna |
-| 31  | [You're not gonna](#31-youre-not-gonna) | `/jər nɑː ˈɡʌnə/` | 缩约 + 省音 + gonna |
-| 32  | [He's not gonna](#32-hes-not-gonna) | `/hiz nɑː ˈɡʌnə/` | 缩约 + 省音 + gonna |
-| 33  | [She's not gonna](#33-shes-not-gonna) | `/ʃiz nɑː ˈɡʌnə/` | 缩约 + 省音 + gonna |
-| 34  | [They're not gonna](#34-theyre-not-gonna) | `/ðer nɑː ˈɡʌnə/` | 缩约 + 省音 + gonna |
-| 35  | [I'm not much of a](#35-im-not-much-of-a) | `/əm nɑː ˈmʌtʃəvə/` | 弱读 + 连读 + 省音 |
-| 36  | [I'm not good at](#36-im-not-good-at) | `/əm nɑː ˈɡʊd ət/` | 弱读 + 连读 + 浊化 |
-| 37  | [Are you ready to](#37-are-you-ready-to) | `/ər jə ˈredi də/` | 弱读 + 连读 + 浊化 |
-| 38  | [Are you ready for](#38-are-you-ready-for) | `/ər jə ˈredi fɔːr/` | 弱读 + 连读 r      |
-| 39  | [Are you all set for](#39-are-you-all-set-for) | `/ər jə ɔːl ˈset fɔːr/` | 弱读 + 滑音 + 失爆 |
-| 40  | [Are you prepared for](#40-are-you-prepared-for) | `/ər jə prɪˈpeəd fɔːr/` | 弱读 + 连读 r      |
-| 41  | [I didn't get a chance to](#41-i-didnt-get-a-chance-to) | `/aɪ ˈdɪdən ˈɡeɾə ˈtʃæns tə/` | 省音 + 闪音 + 弱读 |
-| 42  | [I didn't even get a chance to](#42-i-didnt-even-get-a-chance-to) | `/aɪ ˈdɪdən ˈiːvən ˈɡeɾə ˈtʃæns tə/` | 省音 + 闪音 + 弱读 |
-| 43  | [I've never been](#43-ive-never-been) | `/aɪv ˈnevər bɪn/` | 缩约 + 弱读 + 连读 r |
-| 44  | [I've never done](#44-ive-never-done) | `/aɪv ˈnevər dʌn/` | 缩约 + 连读 r |
-| 45  | [Give him a](#45-give-him-a) | `/ɡɪv ɪm ə/` | 弱读 + h 脱落 + 连读 |
-| 46  | [Give him some](#46-give-him-some) | `/ɡɪv ɪm səm/` | 弱读 + h 脱落      |
-| 47  | [Give her a](#47-give-her-a) | `/ɡɪv ər ə/` | 弱读 + h 脱落 + 连读 r |
-| 48  | [Give her some](#48-give-her-some) | `/ɡɪv ər səm/` | 弱读 + h 脱落      |
-| 49  | [Give it a](#49-give-it-a) | `/ɡɪv ɪɾə/` | 浊化闪音 + 连读     |
-| 50  | [Give it some](#50-give-it-some) | `/ɡɪv ɪd səm/` | 浊化 + 弱读         |
-| 51  | [Give me a](#51-give-me-a) | `/ɡɪmi ə/` | 省读 + 弱读 + 连读   |
-| 52  | [Give me some](#52-give-me-some) | `/ɡɪmi səm/` | 省读 + 弱读 |
-| 53  | [I'm kind of](#53-im-kind-of) | `/aɪm ˈkaɪnda/` | 弱读 + h 无关 |
-| 54  | [I sort of](#54-i-sort-of) | `/aɪ ˈsɔːrdə/` | 弱读 + 连读 r + 浊化 |
-| 55  | [Are you gonna](#55-are-you-gonna) | `/ər jə ˈɡʌnə/` | 弱读 + 缩约 |
-| 56  | [How do you know so much about](#56-how-do-you-know-so-much-about) | `/haʊ də jə noʊ soʊ ˈmʌtʃ əˈbaʊt/` | 弱读 + 同化 + 连读 |
-| 57  | [How much do you know about](#57-how-much-do-you-know-about) | `/haʊ ˈmʌtʃ də jə noʊ əˈbaʊt/` | 弱读 + 同化 + 滑音 |
-| 58  | [I'm trying to](#58-im-trying-to) | `/aɪm ˈtraɪnə/` | 缩约 + 省音 |
+| #   | 句型                                                                   | 连读读音                             | 语音要点                    |
+| --- | ---------------------------------------------------------------------- | ------------------------------------ | --------------------------- |
+| 1   | [[#1. What have you done\|What have you done]]                          | `/ˈwʌt əv jə dʌn/`                   | 弱读 + 连读                 |
+| 2   | [[#2. What do you\|What do you]]                                        | `/ˈwʌdəjə/`                          | 弱读 + 同化                 |
+| 3   | [[#3. How am I going to\|How am I going to]]                            | `/haʊ əmaɪ ˈɡʌnə/`                   | gonna 缩合                  |
+| 4   | [[#4. What am I going to\|What am I going to]]                          | `/wʌt əmaɪ ˈɡʌnə/`                   | gonna 缩合                  |
+| 5   | [[#5. Why don't you\|Why don't you]]                                    | `/waɪ ˈdoʊntʃu/`                     | `/t/`+`/j/` 同化            |
+| 6   | [[#6. Do you mind if I/we\|Do you mind if I/we]]                        | `/dəˈjuː maɪnd ɪfaɪ/`                | 弱读 + 连读                 |
+| 7   | [[#7. I have got a\|I have got a]]                                      | `/aɪv ˈɡɑːtə/`                       | 缩略 + 连读                 |
+| 8   | [[#8. She has got a\|She has got a]]                                    | `/ʃiːz ˈɡɑːtə/`                      | 缩略 + 连读                 |
+| 9   | [[#9. He has got a\|He has got a]]                                      | `/hiːz ˈɡɑːtə/`                      | 缩略 + 连读                 |
+| 10  | [[#10. There must have been a\|There must have been a]]                 | `/ðər ˈmʌstəv bɪnə/`                 | h 脱落 + 弱读               |
+| 11  | [[#11. Have you ever thought about\|Have you ever thought about]]       | `/həv jəˈevər ˈθɔːt əˈbaʊt/`         | 弱读 + 滑音 + 连读          |
+| 12  | [[#12. Don't you have to\|Don't you have to]]                           | `/ˈdoʊntʃu ˈhæftə/`                  | 同化 + 弱读                 |
+| 13  | [[#13. I'll have a\|I'll have a]]                                       | `/aɪl ˈhævə/`                        | 缩约 + 连读                 |
+| 14  | [[#14. If I were you, I would\|If I were you, I would]]                 | `/ɪf aɪ wɜː juː aɪd/`                | 连读 + 缩约                 |
+| 15  | [[#15. Is this your\|Is this your]]                                     | `/ɪz ðɪs jɔː/`                       | 同化 + 弱读                 |
+| 16  | [[#16. Is that your\|Is that your]]                                     | `/ɪz ðæt jɔː/`                       | 同化 + 弱读                 |
+| 17  | [[#17. This isn't a\|This isn't a]]                                     | `/ðɪs ˈɪzənə/`                       | 省音 + 连读                 |
+| 18  | [[#18. This isn't about\|This isn't about]]                             | `/ðɪs ˈɪzənəˈbaʊt/`                  | 省音 + 失爆                 |
+| 19  | [[#19. I'll do whatever I can\|I'll do whatever I can]]                 | `/aɪl duː wʌˈtevər aɪ kæn/`          | 缩约 + 连读 r               |
+| 20  | [[#20. I'll do everything in my power\|I'll do everything in my power]] | `/aɪl duː ˈevriθɪŋ ɪn maɪ ˈpaʊər/`   | 缩约 + 连读                 |
+| 21  | [[#21. I was wondering if you/I/we\|I was wondering if you/I/we]]       | `/aɪ wəz ˈwʌndərɪŋ ɪf juː/`          | 弱读 + 连读                 |
+| 22  | [[#22. I wonder if you/I/we\|I wonder if you/I/we]]                     | `/aɪ ˈwʌndər ɪf juː/`                | 弱读 + 连读 r               |
+| 23  | [[#23. If you have any questions\|If you have any questions]]           | `/ɪf jə hæv ˈeni ˈkwestʃənz/`        | 弱读 + 连读                 |
+| 24  | [[#24. if any questions\|if any questions]]                             | `/ɪf ˈeni ˈkwestʃənz/`               | 连读 + 弱读                 |
+| 25  | [[#25. I'm glad that you\|I'm glad that you]]                           | `/aɪm glæd jə/`                      | 省音 + 弱读                 |
+| 26  | [[#26. Tell me about\|Tell me about]]                                   | `/tel mi əˈbaʊt/`                    | 连读 + 失爆                 |
+| 27  | [[#27. Tell me more about\|Tell me more about]]                         | `/tel mi mɔːr əˈbaʊt/`               | 连读 r + 失爆               |
+| 28  | [[#28. I'm up for\|I'm up for]]                                         | `/aɪˈmʌ fɔːr/`                       | 缩约 + 连读 + 失爆 + 连读 r |
+| 29  | [[#29. I'm sorry to\|I'm sorry to]]                                     | `/əm ˈsɑːri də/`                     | 弱读 + 连读 + 浊化          |
+| 30  | [[#30. I'm not gonna\|I'm not gonna]]                                   | `/əm nɑː ˈɡʌnə/`                     | 弱读 + 省音 + gonna         |
+| 31  | [[#31. You're not gonna\|You're not gonna]]                             | `/jər nɑː ˈɡʌnə/`                    | 缩约 + 省音 + gonna         |
+| 32  | [[#32. He's not gonna\|He's not gonna]]                                 | `/hiz nɑː ˈɡʌnə/`                    | 缩约 + 省音 + gonna         |
+| 33  | [[#33. She's not gonna\|She's not gonna]]                               | `/ʃiz nɑː ˈɡʌnə/`                    | 缩约 + 省音 + gonna         |
+| 34  | [[#34. They're not gonna\|They're not gonna]]                           | `/ðer nɑː ˈɡʌnə/`                    | 缩约 + 省音 + gonna         |
+| 35  | [[#35. I'm not much of a\|I'm not much of a]]                           | `/əm nɑː ˈmʌtʃəvə/`                  | 弱读 + 连读 + 省音          |
+| 36  | [[#36. I'm not good at\|I'm not good at]]                               | `/əm nɑː ˈɡʊd ət/`                   | 弱读 + 连读 + 浊化          |
+| 37  | [[#37. Are you ready to\|Are you ready to]]                             | `/ər jə ˈredi də/`                   | 弱读 + 连读 + 浊化          |
+| 38  | [[#38. Are you ready for\|Are you ready for]]                           | `/ər jə ˈredi fɔːr/`                 | 弱读 + 连读 r               |
+| 39  | [[#39. Are you all set for\|Are you all set for]]                       | `/ər jə ɔːl ˈset fɔːr/`              | 弱读 + 滑音 + 失爆          |
+| 40  | [[#40. Are you prepared for\|Are you prepared for]]                     | `/ər jə prɪˈpeəd fɔːr/`              | 弱读 + 连读 r               |
+| 41  | [[#41. I didn't get a chance to\|I didn't get a chance to]]             | `/aɪ ˈdɪdən ˈɡeɾə ˈtʃæns tə/`        | 省音 + 闪音 + 弱读          |
+| 42  | [[#42. I didn't even get a chance to\|I didn't even get a chance to]]   | `/aɪ ˈdɪdən ˈiːvən ˈɡeɾə ˈtʃæns tə/` | 省音 + 闪音 + 弱读          |
+| 43  | [[#43. I've never been\|I've never been]]                               | `/aɪv ˈnevər bɪn/`                   | 缩约 + 弱读 + 连读 r        |
+| 44  | [[#44. I've never done\|I've never done]]                               | `/aɪv ˈnevər dʌn/`                   | 缩约 + 连读 r               |
+| 45  | [[#45. Give him a\|Give him a]]                                         | `/ɡɪv ɪm ə/`                         | 弱读 + h 脱落 + 连读        |
+| 46  | [[#46. Give him some\|Give him some]]                                   | `/ɡɪv ɪm səm/`                       | 弱读 + h 脱落               |
+| 47  | [[#47. Give her a\|Give her a]]                                         | `/ɡɪv ər ə/`                         | 弱读 + h 脱落 + 连读 r      |
+| 48  | [[#48. Give her some\|Give her some]]                                   | `/ɡɪv ər səm/`                       | 弱读 + h 脱落               |
+| 49  | [[#49. Give it a\|Give it a]]                                           | `/ɡɪv ɪɾə/`                          | 浊化闪音 + 连读             |
+| 50  | [[#50. Give it some\|Give it some]]                                     | `/ɡɪv ɪd səm/`                       | 浊化 + 弱读                 |
+| 51  | [[#51. Give me a\|Give me a]]                                           | `/ɡɪmi ə/`                           | 省读 + 弱读 + 连读          |
+| 52  | [[#52. Give me some\|Give me some]]                                     | `/ɡɪmi səm/`                         | 省读 + 弱读                 |
+| 53  | [[#53. I'm kind of\|I'm kind of]]                                       | `/aɪm ˈkaɪnda/`                      | 缩约 + 省音                 |
+| 54  | [[#54. I sort of\|I sort of]]                                           | `/aɪ ˈsɔːrdə/`                       | 弱读 + 连读 r + 浊化        |
+| 55  | [[#55. Are you gonna\|Are you gonna]]                                   | `/ər jə ˈɡʌnə/`                      | 弱读 + 缩约                 |
+| 56  | [[#56. How do you know so much about\|How do you know so much about]]   | `/haʊ də jə noʊ soʊ ˈmʌtʃ əˈbaʊt/`   | 弱读 + 同化 + 连读          |
+| 57  | [[#57. How much do you know about\|How much do you know about]]         | `/haʊ ˈmʌtʃ də jə noʊ əˈbaʊt/`       | 弱读 + 同化 + 滑音          |
+| 58  | [[#58. I'm trying to\|I'm trying to]]                                   | `/aɪm ˈtraɪnə/`                      | 缩约 + 省音                 |
+| 59  | [[#59. There is no need to\|There is no need to]]                       | `/ðerz noʊ ˈniːd də/`                | 缩约 + 失爆 + 浊化          |
+| 60  | [[#60. I want you to\|I want you to]]                                   | `/aɪ ˈwɑːntʃə də/`                   | 同化 + 浊化 + 弱读          |
+| 61  | [[#61. I want him to\|I want him to]]                                   | `/aɪ ˈwɑːnɪm də/`                    | 省音 + 浊化 + 弱读          |
+| 62  | [[#62. I've been thinking about\|I've been thinking about]]             | `/aɪv bɪn ˈθɪŋkɪŋ əˈbaʊt/`           | 缩约 + 弱读 + 连读          |
+| 63  | [[#63. How come you\|How come you]]                                     | `/haʊ kʌm jə/`                       | 弱读                        |
+| 64  | [[#64. How come he\|How come he]]                                       | `/haʊ kʌm i/`                        | h 脱落 + 连读               |
+| 65  | [[#65. I can't afford\|I can't afford]]                                 | `/aɪ kænɾəˈfɔːrd/`                   | 浊化闪音 + 连读 + 弱读      |
+| 66  | [[#66. I was hoping\|I was hoping]]                                     | `/aɪ wəz ˈhoʊpɪŋ/`                   | 弱读 + 连读                 |
+| 67  | [[#67. You might wanna\|You might wanna]]                               | `/jə ˈmaɪɾ ˈwɑːnə/`                  | 击穿 + wanna 缩约           |
+| 68  | [[#68. You might not wanna\|You might not wanna]]                       | `/jə ˈmaɪɾ nɑː ˈwɑːnə/`              | 击穿 + 省音 + wanna 缩约    |
+| 69  | [[#69. There's nothing to\|There's nothing to]]                         | `/ðerz ˈnʌθɪŋ tə/`                   | 缩约 + 弱读 + 连读          |
+| 70  | [[#70. I'm running out of\|I'm running out of]]                         | `/aɪm ˈrʌnɪŋ ˈaʊɾ əv/`              | 缩约 + 击穿 + 连读          |
+| 71  | [[#71. You don't have to\|You don't have to]]                           | `/jə ˈdoʊn hæf tə/`                  | 省音 + 弱读 + 浊化          |
+| 72  | [[#72. I'm used to\|I'm used to]]                                       | `/aɪm ˈjuːst tə/`                    | 缩约 + 浊化 + 弱读          |
+| 73  | [[#73. You'll get used to\|You'll get used to]]                         | `/jəl ˈɡeɾ ˈjuːst tə/`               | 缩约 + 闪音 + 浊化 + 弱读   |
+| 74  | [[#74. How are you gonna\|How are you gonna]]                           | `/haʊ ər jə ˈɡʌnə/`                  | 弱读 + gonna 缩约           |
+| 75  | [[#75. I wouldn't call it a\|I wouldn't call it a]]                     | `/aɪ ˈwʊdn̩ kɔːl ɪɾ ə/`              | 省音 + 击穿 + 连读 + 弱读   |
+| 76  | [[#76. This is the ...est I've ever\|This is the ...est I've ever]]     | `/ðɪs ɪz ðə ...ɪst aɪˈvɛvər/`       | 弱读 + 连读 + 缩约 + v连读    |
+| 77  | [[#77. There's no use in doing\|There's no use in doing]]           | `/ðerz noʊ juːs ɪn ˈduːɪŋ/`           | 缩约 + 弱读 + 连读 + 省音（in→/ən/） |
+| 78  | [[#78. Have you ever heard about/of\|Have you ever heard about/of]] | `/həv jə ˈɛvər hɜːrd əˈbaʊt/`         | 弱读 + 连读 + about/of 变体     |
+| 79  | [[#79. I'm about to do\|I'm about to do]]                       | `/aɪm əˈbaʊtə duː/`                   | 缩约 + 弱读 + 省音              |
+| 80  | [[#80. What do you say we\|What do you say we]]                 | `/wʌdəjə ˈseɪ wi/`                     | t 略读 + 同化 + 弱读 + 连读      |
+| 81  | [[#81. You don't know anything about\|You don't know anything about]] | `/jə doʊn noʊ əˈnɪθɪŋ əˈbaʊt/` | 省音 + 弱读 + 连读               |
+| 82  | [[#82. What am I trying to say is\|What am I trying to say is]]   | `/wʌt əm aɪ ˈtraɪɪŋ tə sɪz/`         | 弱读 + 连读 + 省音               |
+| 83  | [[#83. I'd rather do sth.\|I'd rather do sth.]]                 | `/aɪd ˈræðər duː sʌmθɪŋ/`                   | 缩约 + 弱读 + 连读               |
+| 84  | [[#84. Maybe we can/could\|Maybe we can/could]]                 | `/mɛb iː w ɪ kæn/`                   | 缩约 + 连读 + 弱读               |
 
 ## 句型详解
 
 ### 1. What have you done
+
+[[#句型速查|↑ 返回速查表]]
 
 > [!note] 连读音标
 > `/ˈwʌt əv jə dʌn/`（美式）
@@ -151,6 +179,8 @@ source: "笔记整理"
 > | "you done" | `/ju dʌn/` | 正常连读，`you` 常弱读 `/jə/` |
 
 ### 2. What do you
+
+[[#句型速查|↑ 返回速查表]]
 
 > [!note] 连读音标
 > `/ˈwʌdəjə/`（弱读 + 同化的快速读法）
@@ -171,6 +201,8 @@ source: "笔记整理"
 
 ### 3. How am I going to
 
+[[#句型速查|↑ 返回速查表]]
+
 > [!note] 连读音标
 > `/haʊ əmaɪ ˈɡʌnə/`（口语中 "going to" → "gonna"）
 >
@@ -189,6 +221,8 @@ source: "笔记整理"
 > | 全句 | `/haʊ əmaɪ ˈɡʌnə/` | 连读后流畅一气 |
 
 ### 4. What am I going to
+
+[[#句型速查|↑ 返回速查表]]
 
 > [!note] 连读音标
 > `/wʌt əmaɪ ˈɡʌnə/`（美式）
@@ -209,6 +243,8 @@ source: "笔记整理"
 
 ### 5. Why don't you
 
+[[#句型速查|↑ 返回速查表]]
+
 > [!note] 连读音标
 > `/waɪ ˈdoʊntʃu/`（"don't you" 同化为 "dontcha"）
 >
@@ -226,6 +262,8 @@ source: "笔记整理"
 > | 全句 | `/waɪ ˈdoʊntʃu/` | 同化后一音即出 |
 
 ### 6. Do you mind if I/we
+
+[[#句型速查|↑ 返回速查表]]
 
 > [!note] 连读音标
 > `/dəˈjuː maɪnd ɪfaɪ/`（"if I" 连读）　`/dəˈjuː maɪnd ɪf wiː/`（"if we"）
@@ -248,6 +286,8 @@ source: "笔记整理"
 
 ### 7. I have got a
 
+[[#句型速查|↑ 返回速查表]]
+
 > [!note] 连读音标
 > `/aɪv ˈɡɑːtə/`（"I have" 缩略为 "I've" `/aɪv/`，"got a" 连读 `/ɡɑːtə/`）
 >
@@ -266,6 +306,8 @@ source: "笔记整理"
 > | 全句（美音快速） | `/aɪv ˈɡɑːɾə/` | 闪音让听感更自然 |
 
 ### 8. She has got a
+
+[[#句型速查|↑ 返回速查表]]
 
 > [!note] 连读音标
 > `/ʃiːz ˈɡɑːtə/`（"She has" 缩略为 "She's" `/ʃiːz/`，"got a" 连读 `/ɡɑːtə/`）
@@ -286,6 +328,8 @@ source: "笔记整理"
 
 ### 9. He has got a
 
+[[#句型速查|↑ 返回速查表]]
+
 > [!note] 连读音标
 > `/hiːz ˈɡɑːtə/`（"He has" 缩略为 "He's" `/hiːz/`，"got a" 连读 `/ɡɑːtə/`）
 >
@@ -304,6 +348,8 @@ source: "笔记整理"
 > | 全句（美音快速） | `/hiːz ˈɡɑːɾə/` | 闪音让听感更自然 |
 
 ### 10. There must have been a
+
+[[#句型速查|↑ 返回速查表]]
 
 > [!note] 连读音标
 > `/ðər ˈmʌstəv bɪnə/`（"must have" 缩略为 "must've" `/ˈmʌstəv/`，"been a" 连读 `/bɪnə/`）
@@ -324,6 +370,8 @@ source: "笔记整理"
 > | 全句 | `/ðər ˈmʌstəv bɪnə/` | 整句连读，一气呵成 |
 
 ### 11. Have you ever thought about
+
+[[#句型速查|↑ 返回速查表]]
 
 > [!note] 连读音标
 > `/həv jəˈevər ˈθɔːt əˈbaʊt/`（"Have you" 弱读 `/həv jə/`，句尾 about 的 `/t/` 在口语中常弱读为失爆）
@@ -346,6 +394,8 @@ source: "笔记整理"
 
 ### 12. Don't you have to
 
+[[#句型速查|↑ 返回速查表]]
+
 > [!note] 连读音标
 > `/ˈdoʊntʃu ˈhæftə/`（"Don't you" 同化为 "dontcha" `/doʊntʃu/`，"have to" → `/ˈhæftə/`）
 >
@@ -365,6 +415,8 @@ source: "笔记整理"
 
 ### 13. I'll have a
 
+[[#句型速查|↑ 返回速查表]]
+
 > [!note] 连读音标
 > `/aɪl ˈhævə/`（"I will" 缩略为 "I'll" `/aɪl/`，"have a" 连读 `/hævə/`）
 >
@@ -383,6 +435,8 @@ source: "笔记整理"
 > | 全句 | `/aɪl ˈhævə/` | 缩约开头、连读收尾，一气呵成 |
 
 ### 14. If I were you, I would
+
+[[#句型速查|↑ 返回速查表]]
 
 > [!note] 连读音标
 > `/ɪf aɪ wɜː juː aɪd/`（"I would" 缩略为 "I'd" `/aɪd/`，"If I" 连读 `/ɪfaɪ/`）
@@ -404,6 +458,8 @@ source: "笔记整理"
 
 ### 15. Is this your
 
+[[#句型速查|↑ 返回速查表]]
+
 > [!note] 连读音标
 > `/ɪz ðɪs jɔː/`（"Is" 弱读 `/ɪz/`，"this your" 快速时 `/s/`+`/j/` 同化为 `/ʃ/`，读作 `/ðɪʃɔː/`）
 >
@@ -422,6 +478,8 @@ source: "笔记整理"
 > | 全句 | `/ɪz ðɪʃɔː/` | 同化后连成一气，听感自然 |
 
 ### 16. Is that your
+
+[[#句型速查|↑ 返回速查表]]
 
 > [!note] 连读音标
 > `/ɪz ðæt jɔː/`（"Is" 弱读 `/ɪz/`，"that your" 快速时 `/t/`+`/j/` 同化为 `/tʃ/`，读作 `/ðætʃɔː/`）
@@ -442,6 +500,8 @@ source: "笔记整理"
 
 ### 17. This isn't a
 
+[[#句型速查|↑ 返回速查表]]
+
 > [!note] 连读音标
 > `/ðɪs ˈɪzənə/`（"isn't" 中 `/t/` 常脱落不发音，读 `/ˈɪzən/`，"isn't a" 连读 `/ˈɪzənə/`）
 >
@@ -461,6 +521,8 @@ source: "笔记整理"
 
 ### 18. This isn't about
 
+[[#句型速查|↑ 返回速查表]]
+
 > [!note] 连读音标
 > `/ðɪs ˈɪzənəˈbaʊt/`（"isn't" 中 `/t/` 脱落读 `/ˈɪzən/`，"isn't about" 连读 `/ˈɪzənəˈbaʊt/`，句尾 about 的 `/t/` 常失爆只做口型）
 >
@@ -479,6 +541,8 @@ source: "笔记整理"
 > | 全句 | `/ðɪs ˈɪzənəˈbaʊt/` | 省音推进、连读收尾，语气笃定 |
 
 ### 19. I'll do whatever I can
+
+[[#句型速查|↑ 返回速查表]]
 
 > [!note] 连读音标
 > `/aɪl duː wʌˈtevər aɪ kæn/`（"I will" 缩略为 "I'll" `/aɪl/`，"whatever I" 连读 r `/wʌˈtevər aɪ/`，"can" 重读 `/kæn/`）
@@ -500,6 +564,8 @@ source: "笔记整理"
 
 ### 20. I'll do everything in my power
 
+[[#句型速查|↑ 返回速查表]]
+
 > [!note] 连读音标
 > `/aɪl duː ˈevriθɪŋ ɪn maɪ ˈpaʊər/`（"I'll" 缩约 `/aɪl/`，"everything in" 连读 `/ŋ/`+`/ɪ/`，"power" 结尾 `/ər/` 在美音中保留 r 尾）
 >
@@ -519,6 +585,8 @@ source: "笔记整理"
 > | 全句 | `/aɪl duː ˈevriθɪŋ ɪn maɪ ˈpaʊər/` | 缩约开头、鼻音连读推进、r 尾自然过渡 |
 
 ### 21. I was wondering if you/I/we
+
+[[#句型速查|↑ 返回速查表]]
 
 > [!note] 连读音标
 > `/aɪ wəz ˈwʌndərɪŋ ɪf juː/`（"was" 弱读 `/wəz/`，"wondering if" 连读 `/ŋ/`+`/ɪ/`，"you" 轻读 `/jə/`）
@@ -540,6 +608,8 @@ source: "笔记整理"
 
 ### 22. I wonder if you/I/we
 
+[[#句型速查|↑ 返回速查表]]
+
 > [!note] 连读音标
 > `/aɪ ˈwʌndər ɪf juː/`（"wonder if" 连读 r `/ˈwʌndər ɪf/`，"you" 轻读 `/jə/`）
 >
@@ -559,6 +629,8 @@ source: "笔记整理"
 > | 全句 | `/aɪ ˈwʌndər ɪf juː/` | 连读 r 过渡，语速自然、语气柔和 |
 
 ### 23. If you have any questions
+
+[[#句型速查|↑ 返回速查表]]
 
 > [!note] 连读音标
 > `/ɪf jə hæv ˈeni ˈkwestʃənz/`（"If you" 快速读 `/ɪfjə/`，"have any" `/hæv eni/` 连读，"questions" 口语简化 `/ˈkwestʃənz/`）
@@ -580,6 +652,8 @@ source: "笔记整理"
 
 ### 24. if any questions
 
+[[#句型速查|↑ 返回速查表]]
+
 > [!note] 连读音标
 > `/ɪf ˈeni ˈkwestʃənz/`（"if" 弱读 `/ɪf/`，"if any" 连读 `/ˈɪfəni/`，"questions" 简化 `/ˈkwestʃənz/`）
 >
@@ -598,6 +672,8 @@ source: "笔记整理"
 > | 全句 | `/ɪf ˈeni ˈkwestʃənz/` | 连读开头、单位重音收尾 |
 
 ### 25. I'm glad that you
+
+[[#句型速查|↑ 返回速查表]]
 
 > [!note] 连读音标
 > `/aɪm glæd jə/`（"I am" 缩略 "I'm" `/aɪm/`，"that" 口语中常省略不读，"you" 弱读 `/jə/`）
@@ -619,6 +695,8 @@ source: "笔记整理"
 
 ### 26. Tell me about
 
+[[#句型速查|↑ 返回速查表]]
+
 > [!note] 连读音标
 > `/tel mi əˈbaʊt/`（"Tell me" 正常连读，"me about" `/mi əˈbaʊt/` 连读，句尾 about 的 `/t/` 常失爆只做口型）
 >
@@ -638,6 +716,8 @@ source: "笔记整理"
 > | 全句 | `/tel mi əˈbaʊt/` | 连读推进、失爆收尾，自然引出话题 |
 
 ### 27. Tell me more about
+
+[[#句型速查|↑ 返回速查表]]
 
 > [!note] 连读音标
 > `/tel mi mɔːr əˈbaʊt/`（"more about" 连读 r `/mɔːr əˈbaʊt/`，句尾 about 的 `/t/` 常失爆）
@@ -659,6 +739,8 @@ source: "笔记整理"
 
 ### 28. I'm up for
 
+[[#句型速查|↑ 返回速查表]]
+
 > [!note] 连读音标
 > `/aɪˈmʌ fɔːr/`（"I am" 缩略 "I'm" `/aɪm/`，"I'm up" 连读 `/aɪˈmʌ/`，"up for" 中 `/p/` 在 `/f/` 前失爆省略，"for" 后接元音时留 r 尾）
 >
@@ -678,6 +760,8 @@ source: "笔记整理"
 > | 全句 | `/aɪˈmʌ fɔːr/` | 连读推进、/p/ 失爆省音、r 连读收尾，非常自然 |
 
 ### 29. I'm sorry to
+
+[[#句型速查|↑ 返回速查表]]
 
 > [!note] 连读音标
 > `/əm ˈsɑːri də/`（"I am" 缩约 "I'm" 且弱读 `/əm/`，"sorry to" 连读，`to` 弱读后在两个元音间浊化为 `/də/`）
@@ -699,6 +783,8 @@ source: "笔记整理"
 
 ### 30. I'm not gonna
 
+[[#句型速查|↑ 返回速查表]]
+
 > [!note] 连读音标
 > `/əm nɑː ˈɡʌnə/`（"I'm" 弱读 `/əm/`，"not" 的 `/t/` 在 `/ɡ/` 前完全脱落不发音，读 `/nɑː/`，"gonna" = going to `/ˈɡʌnə/`）
 >
@@ -716,6 +802,8 @@ source: "笔记整理"
 > | "not gonna" | `/nɑː ˈɡʌnə/` | `/t/` 在 `/ɡ/` 前完全脱落（规则 #7），只留 `/nɑː/`；gonna 缩合省音 |
 
 ### 31. You're not gonna
+
+[[#句型速查|↑ 返回速查表]]
 
 > [!note] 连读音标
 > `/jər nɑː ˈɡʌnə/`（"You are" 缩约 "You're" `/jər/`，"not" 的 `/t/` 完全脱落读 `/nɑː/`，"gonna" = going to）
@@ -735,6 +823,8 @@ source: "笔记整理"
 
 ### 32. He's not gonna
 
+[[#句型速查|↑ 返回速查表]]
+
 > [!note] 连读音标
 > `/hiz nɑː ˈɡʌnə/`（"He is" 缩约 "He's" `/hiz/`，"not" 的 `/t/` 完全脱落读 `/nɑː/`，"gonna" = going to）
 >
@@ -752,6 +842,8 @@ source: "笔记整理"
 > | "not gonna" | `/nɑː ˈɡʌnə/` | `/t/` 完全脱落（规则 #7），只留 `/nɑː/`；gonna 缩合省音 |
 
 ### 33. She's not gonna
+
+[[#句型速查|↑ 返回速查表]]
 
 > [!note] 连读音标
 > `/ʃiz nɑː ˈɡʌnə/`（"She is" 缩约 "She's" `/ʃiz/`，"not" 的 `/t/` 完全脱落读 `/nɑː/`，"gonna" = going to）
@@ -771,6 +863,8 @@ source: "笔记整理"
 
 ### 34. They're not gonna
 
+[[#句型速查|↑ 返回速查表]]
+
 > [!note] 连读音标
 > `/ðer nɑː ˈɡʌnə/`（"They are" 缩约 "They're" `/ðer/`，"not" 的 `/t/` 完全脱落读 `/nɑː/`，"gonna" = going to）
 >
@@ -788,6 +882,8 @@ source: "笔记整理"
 > | "not gonna" | `/nɑː ˈɡʌnə/` | `/t/` 完全脱落（规则 #7），只留 `/nɑː/`；gonna 缩合省音 |
 
 ### 35. I'm not much of a
+
+[[#句型速查|↑ 返回速查表]]
 
 > [!note] 连读音标
 > `/əm nɑː ˈmʌtʃəvə/`（"I'm" 弱读 `/əm/`，"not" 的 `/t/` 在 `/m/` 前完全脱落读 `/nɑː/`，"much of a" 连读 `/ˈmʌtʃəvə/`（much+of+a 三词合一））
@@ -809,6 +905,8 @@ source: "笔记整理"
 
 ### 36. I'm not good at
 
+[[#句型速查|↑ 返回速查表]]
+
 > [!note] 连读音标
 > `/əm nɑː ˈɡʊd ət/`（"I'm" 弱读 `/əm/`，"not" 的 `/t/` 在 `/ɡ/` 前完全脱落读 `/nɑː/`，"good at" 连读 `/ˈɡʊd ət/`，"at" 弱读 `/ət/`）
 >
@@ -829,6 +927,8 @@ source: "笔记整理"
 
 ### 37. Are you ready to
 
+[[#句型速查|↑ 返回速查表]]
+
 > [!note] 连读音标
 > `/ər jə ˈredi də/`（"Are you" 中 are 弱读 `/ər/`、you 弱读 `/jə/`，"ready to" 中 to 弱读且在元音间浊化为 `/də/`）
 >
@@ -848,6 +948,8 @@ source: "笔记整理"
 
 ### 38. Are you ready for
 
+[[#句型速查|↑ 返回速查表]]
+
 > [!note] 连读音标
 > `/ər jə ˈredi fɔːr/`（"Are you" 中 are 弱读 `/ər/`、you 弱读 `/jə/`，"ready for" 连读，for 后接名词时词尾 `/r/` 视后接词而定）
 >
@@ -866,6 +968,8 @@ source: "笔记整理"
 > | 全句 | `/ər jə ˈredi fɔːr/` | 弱读开头、r 尾过渡，询问准备状态 |
 
 ### 39. Are you all set for
+
+[[#句型速查|↑ 返回速查表]]
 
 > [!note] 连读音标
 > `/ər jə ɔːl ˈset fɔːr/`（"Are you" 中 are 弱读 `/ər/`、you 弱读 `/jə/`，"you all" 间插入 `/j/` 滑音，"all set" 正常连读，"set for" 中 `/t/` 在 `/f/` 前失爆）
@@ -888,6 +992,8 @@ source: "笔记整理"
 
 ### 40. Are you prepared for
 
+[[#句型速查|↑ 返回速查表]]
+
 > [!note] 连读音标
 > `/ər jə prɪˈpeəd fɔːr/`（"Are you" 中 are 弱读 `/ər/`、you 弱读 `/jə/`，"prepared for" 连读，for 后接名词时词尾 `/r/` 视后接词而定）
 >
@@ -906,6 +1012,8 @@ source: "笔记整理"
 > | 全句 | `/ər jə prɪˈpeəd fɔːr/` | 弱读开头、r 尾过渡，语气较 ready 更正式 |
 
 ### 41. I didn't get a chance to
+
+[[#句型速查|↑ 返回速查表]]
 
 > [!note] 连读音标
 > `/aɪ ˈdɪdən ˈɡeɾə ˈtʃæns tə/`（"didn't" 快读中 `/t/` 在 `/ɡ/` 前脱落，"get a" 中 `/t/` 浊化为闪音 `/ɾ/` 并与 a 连读 → `/ˈɡeɾə/`，"chance to" 中 to 弱读 `/tə/`）
@@ -928,6 +1036,8 @@ source: "笔记整理"
 
 ### 42. I didn't even get a chance to
 
+[[#句型速查|↑ 返回速查表]]
+
 > [!note] 连读音标
 > `/aɪ ˈdɪdən ˈiːvən ˈɡeɾə ˈtʃæns tə/`（"didn't" 的 `/t/` 完全脱落读 `/ˈdɪdən/`，"didn't even" 中 `/n/` 与 even 开头元音连读，"get a" 中 `/t/` 浊化为闪音 `/ɾ/` 并与 a 连读，"to" 弱读 `/tə/`）
 >
@@ -949,6 +1059,8 @@ source: "笔记整理"
 
 ### 43. I've never been
 
+[[#句型速查|↑ 返回速查表]]
+
 > [!note] 连读音标
 > `/aɪv ˈnevər bɪn/`（"I have" 缩约 "I've" `/aɪv/`，"never" 美音带 r 尾 `/ˈnevər/`，"been" 弱读 `/bɪn/`）
 >
@@ -968,6 +1080,8 @@ source: "笔记整理"
 > | 全句 | `/aɪv ˈnevər bɪn/` | 缩约开头、r 尾过渡、弱读收尾，简洁自然 |
 
 ### 44. I've never done
+
+[[#句型速查|↑ 返回速查表]]
 
 > [!note] 连读音标
 > `/aɪv ˈnevər dʌn/`（"I have" 缩约 "I've" `/aɪv/`，"never" `/ˈnevər/`，"done" 重读 `/dʌn/`）
@@ -989,6 +1103,8 @@ source: "笔记整理"
 
 ### 45. Give him a
 
+[[#句型速查|↑ 返回速查表]]
+
 > [!note] 连读音标
 > `/ɡɪv ɪm ə/`（"him" 弱读 `/ɪm/`，词首 h 脱落，"a" 弱读 `/ə/` 与 m 连读）
 >
@@ -1007,6 +1123,8 @@ source: "笔记整理"
 > | 全句 | `/ɡɪv ɪm ə kɔːl/` | 弱读开头、连读推进，口语极自然 |
 
 ### 46. Give him some
+
+[[#句型速查|↑ 返回速查表]]
 
 > [!note] 连读音标
 > `/ɡɪv ɪm səm/`（"him" 弱读 `/ɪm/`，h 脱落，"some" 弱读 `/səm/`）
@@ -1027,6 +1145,8 @@ source: "笔记整理"
 
 ### 47. Give her a
 
+[[#句型速查|↑ 返回速查表]]
+
 > [!note] 连读音标
 > `/ɡɪv ər ə/`（"her" 弱读 `/ər/`，h 脱落，词尾 r 与 a 连读）
 >
@@ -1045,6 +1165,8 @@ source: "笔记整理"
 > | 全句 | `/ɡɪv ər ə tʃæns/` | 弱读收放自然，语气温和 |
 
 ### 48. Give her some
+
+[[#句型速查|↑ 返回速查表]]
 
 > [!note] 连读音标
 > `/ɡɪv ər səm/`（"her" 弱读 `/ər/`，h 脱落，"some" 弱读 `/səm/`）
@@ -1065,6 +1187,8 @@ source: "笔记整理"
 
 ### 49. Give it a
 
+[[#句型速查|↑ 返回速查表]]
+
 > [!note] 连读音标
 > `/ɡɪv ɪɾə/`（"it" 的 `/t/` 在元音间浊化为闪音 `/ɾ/`，与 a 连读成 `/ɪɾə/`）
 >
@@ -1083,6 +1207,8 @@ source: "笔记整理"
 > | 全句 | `/ɡɪv ɪɾə traɪ/` | 闪音连读一气呵成，鼓励语气自然 |
 
 ### 50. Give it some
+
+[[#句型速查|↑ 返回速查表]]
 
 > [!note] 连读音标
 > `/ɡɪv ɪd səm/`（"it" 的 `/t/` 浊化为 `/d/`，与 some 连读，"some" 弱读 `/səm/`）
@@ -1103,6 +1229,8 @@ source: "笔记整理"
 
 ### 51. Give me a
 
+[[#句型速查|↑ 返回速查表]]
+
 > [!note] 连读音标
 > `/ɡɪmi ə/`（"give me" 快速口语缩为 "gimme" `/ɡɪmi/`——give 的 "ve" 省读，me 的 m 保留，与 a 连读）
 >
@@ -1121,6 +1249,8 @@ source: "笔记整理"
 > | 全句 | `/ɡɪmi ə hænd/` | 缩约开头、连读推进，日常高频 |
 
 ### 52. Give me some
+
+[[#句型速查|↑ 返回速查表]]
 
 > [!note] 连读音标
 > `/ɡɪmi səm/`（"give me" 快速口语缩为 "gimme" `/ɡɪmi/`——give 的 "ve" 省读，me 的 m 保留，"some" 弱读 `/səm/`）
@@ -1141,6 +1271,8 @@ source: "笔记整理"
 
 ### 53. I'm kind of
 
+[[#句型速查|↑ 返回速查表]]
+
 > [!note] 连读音标
 > `/aɪm ˈkaɪndə/`（"I'm" 缩约 `/aɪm/`，"kind of" 弱读缩为 "kinda" `/ˈkaɪndə/`——"of" 的 `/v/` 省读只剩 `/ə/`）
 >
@@ -1159,6 +1291,8 @@ source: "笔记整理"
 > | 全句 | `/aɪm ˈkaɪndə bɪzi/` | 缩约 + 弱读，语速自然 |
 
 ### 54. I sort of
+
+[[#句型速查|↑ 返回速查表]]
 
 > [!note] 连读音标
 > `/aɪ ˈsɔːrdə/`（"sort of" 弱读缩为 "sorta" `/ˈsɔːrdə/`——"of" 的 `/v/` 省读只剩 `/ə/`，"sort" 的 `/t/` 浊化为 `/d/` 与 ə 连读）
@@ -1179,6 +1313,8 @@ source: "笔记整理"
 
 ### 55. Are you gonna
 
+[[#句型速查|↑ 返回速查表]]
+
 > [!note] 连读音标
 > `/ər jə ˈɡʌnə/`（"are" 弱读 `/ər/`，"you" 弱读 `/jə/`，"gonna" 是 "going to" 的口语缩约 `/ˈɡʌnə/`）
 >
@@ -1197,6 +1333,8 @@ source: "笔记整理"
 > | 全句 | `/ər jə ˈɡʌnə kʌm/` | 弱读开头、整句轻快，疑问语气自然 |
 
 ### 56. How do you know so much about
+
+[[#句型速查|↑ 返回速查表]]
 
 > [!note] 连读音标
 > `/haʊ də jə noʊ soʊ ˈmʌtʃ əˈbaʊt/`（"do you" 弱读连读为 `/dəjə/`，也可同化为 `/dʒə/` "dja"）
@@ -1218,6 +1356,8 @@ source: "笔记整理"
 
 ### 57. How much do you know about
 
+[[#句型速查|↑ 返回速查表]]
+
 > [!note] 连读音标
 > `/haʊ ˈmʌtʃ də jə noʊ əˈbaʊt/`（"do you" 弱读连读为 `/dəjə/`，也可同化为 `/dʒə/` "dja"）
 >
@@ -1238,6 +1378,8 @@ source: "笔记整理"
 
 ### 58. I'm trying to
 
+[[#句型速查|↑ 返回速查表]]
+
 > [!note] 连读音标
 > `/aɪm ˈtraɪnə/`（"I'm" 缩约 `/aɪm/`，"trying to" 弱读缩为 "tryna" `/ˈtraɪnə/`——"to" 的元音省读、`/ŋ/` 变 `/n/`）
 >
@@ -1255,10 +1397,623 @@ source: "笔记整理"
 > | "trying to" | `/ˈtraɪnə/` | 缩为 `tryna`：`/ŋ/`→`/n/`，`to` 元音省读（规则 #7 + #4） |
 > | 全句 | `/aɪm ˈtraɪnə/` | 缩约 + 缩合，口语极简 |
 
+### 59. There is no need to
+
+[[#句型速查|↑ 返回速查表]]
+
+> [!note] 连读音标
+> `/ðerz noʊ ˈniːd də/`（"There is" 缩约 "There's" `/ðerz/`；"need" 尾 `/d/` 失爆只做口型；"to" 弱读 `/tə/`，其 `/t/` 浊化为 `/d/` → `/də/`）
+>
+> 涉及规则：#8 缩约（There is = There's） · #5 不完全爆破（need 尾 `/d/` 失爆） · #6 浊化（to 的 `/t/` → `/d/`） · #4 弱读（to → `/də/`）
+
+> [!example] 例句
+> - There's no need to worry.
+> - There's no need to explain.
+> - There's no need to rush.
+
+> [!success] 声音序列
+> | 片段 | 连读读音 | 语音现象 |
+> |------|---------|---------|
+> | "There is" | `/ðerz/` | 缩约为 `There's`（规则 #8） |
+> | "no need" | `/noʊ niːd/` | 双元音 + 长元音，清晰 |
+> | "need to" | `/niːd də/` | `need` 尾 `/d/` 失爆只做口型（规则 #5）；`to` 的 `/t/` 浊化为 `/d/`、弱读 `/də/`（规则 #6 + #4） |
+> | 全句 | `/ðerz noʊ ˈniːd də/` | 缩约开场、失爆 + 浊化衔接，语气干脆 |
+
+### 60. I want you to
+
+[[#句型速查|↑ 返回速查表]]
+
+> [!note] 连读音标
+> `/aɪ ˈwɑːntʃə də/`（"want you" 中 `want` 尾 `/t/` 与 `you` 首 `/j/` 同化为 `/tʃ/` → `/ˈwɑːntʃə/`；"to" 的 `/t/` 浊化为 `/d/`、再弱读成 `/də/`）
+>
+> 涉及规则：#3 同化（`/t/` + `/j/` → `/tʃ/`） · #6 浊化（`to` 的 `/t/` → `/d/`） · #4 弱读（`you` → `/jə/`，`to` → `/də/`）
+
+> [!example] 例句
+> - I want you to know the truth.
+> - I want you to be careful.
+> - I want you to try again.
+
+> [!success] 声音序列
+> | 片段 | 连读读音 | 语音现象 |
+> |------|---------|---------|
+> | "want you" | `/ˈwɑːntʃə/` | `want` 尾 `/t/` 与 `you` 首 `/j/` 同化为 `/tʃ/`，`you` 弱读 `/jə/` 并入（规则 #3 + #4） |
+> | "to" | `/də/` | `to` 的 `/t/` 浊化为 `/d/`，再弱读为 `/də/`（规则 #6 + #4） |
+> | 全句 | `/aɪ ˈwɑːntʃə də/` | 同化 + 浊化 + 弱读，三个词连成一串 |
+
+### 61. I want him to
+
+[[#句型速查|↑ 返回速查表]]
+
+> [!note] 连读音标
+> `/aɪ ˈwɑːnɪm də/`（"want him" 中 `want` 尾 `/t/` 与 `him` 首 `/h/` 相邻，两个音**全部省略** → `/ˈwɑːnɪm/`；"to" 的 `/t/` 浊化为 `/d/`、再弱读成 `/də/`）
+>
+> 涉及规则：#7 省音（`want` 尾 `/t/` 省略） · #10 h 脱落（`him` 首 `/h/` 省略） · #1 辅音+元音连读（`/n/` + `/ɪm/`） · #6 浊化（`to` 的 `/t/` → `/d/`） · #4 弱读（`to` → `/də/`）
+
+> [!example] 例句
+> - I want him to stay.
+> - I want him to call me back.
+> - I want him to come with us.
+
+> [!success] 声音序列
+> | 片段 | 连读读音 | 语音现象 |
+> |------|---------|---------|
+> | "want him" | `/ˈwɑːnɪm/` | `want` 尾 `/t/` 与 `him` 首 `/h/` 全部省略（规则 #7 + #10），`/n/` 直接与 `/ɪm/` 连读（规则 #1） |
+> | "him to" | `/ɪm də/` | `to` 的 `/t/` 浊化为 `/d/`、再弱读为 `/də/`（规则 #6 + #4） |
+> | 全句 | `/aɪ ˈwɑːnɪm də/` | 双音省略 + 浊化 + 弱读，干净利落 |
+
+### 62. I've been thinking about
+
+[[#句型速查|↑ 返回速查表]]
+
+> [!note] 连读音标
+> `/aɪv bɪn ˈθɪŋkɪŋ əˈbaʊt/`（"I have" 缩约 "I've" `/aɪv/`，"been" 弱读 `/bɪn/`；"about" 的 `/h/` 脱落成 `/əˈbaʊt/`，"thinking about" 之间 `/ŋ/` 与 `/ə/` 连读）
+>
+> 涉及规则：#8 缩约（I've = I have） · #4 弱读（been → `/bɪn/`） · #1 辅音+元音连读（thinking about → `/ˈθɪŋkɪŋəˈbaʊt/`） · #10 h 脱落（about → `/əˈbaʊt/`） · #5 不完全爆破（句尾 `/t/` 失爆）
+
+> [!example] 例句
+> - I've been thinking about it all day.
+> - I've been thinking about changing majors.
+> - I've been thinking about what you said.
+
+> [!success] 声音序列
+> | 片段 | 连读读音 | 语音现象 |
+> |------|---------|---------|
+> | "I've been" | `/aɪv bɪn/` | `I have` 缩约为 "I've" `/aɪv/`（规则 #8）；`been` 弱读 `/bɪn/`（规则 #4） |
+> | "been thinking" | `/bɪn ˈθɪŋkɪŋ/` | `/n/` 与 `/θ/` 自然过渡，重音落在 "think" |
+> | "thinking about" | `/ˈθɪŋkɪŋəˈbaʊt/` | `/ŋ/` + `/ə/` 连读；`about` 的 `/h/` 脱落；句尾 `/t/` 失爆只做口型（规则 #1 + #10 + #5） |
+> | 全句 | `/aɪv bɪn ˈθɪŋkɪŋ əˈbaʊt/` | 缩约开场、连读收尾，若有所思的铺垫语气 |
+
+### 63. How come you
+
+[[#句型速查|↑ 返回速查表]]
+
+> [!note] 连读音标
+> `/haʊ kʌm jə/`（"How come" 是口语化的 "why"，读作 `/haʊ kʌm/`，`come` 不重读；"you" 弱读 `/jə/`）
+>
+> 涉及规则：#4 弱读（you → `/jə/`）
+
+> [!example] 例句
+> - How come you didn't call me?
+> - How come you're so quiet today?
+> - How come you never told me?
+
+> [!success] 声音序列
+> | 片段 | 连读读音 | 语音现象 |
+> |------|---------|---------|
+> | "How come" | `/haʊ kʌm/` | 固定习语（= why），`come` 不重读 |
+> | "come you" | `/kʌm jə/` | `you` 弱读 `/jə/`（规则 #4） |
+> | 全句 | `/haʊ kʌm jə/` | 口语化提问，语气随意 |
+
+### 64. How come he
+
+[[#句型速查|↑ 返回速查表]]
+
+> [!note] 连读音标
+> `/haʊ kʌm i/`（"How come" = why，`come` 不重读；"he" 的 `/h/` 脱落只剩 `/i/`，与 `come` 尾 `/m/` 连读）
+>
+> 涉及规则：#10 h 脱落（he → `/i/`） · #1 辅音+元音连读（`/m/` + `/i/`）
+
+> [!example] 例句
+> - How come he's not here?
+> - How come he never answers?
+> - How come he left so early?
+> - How come he doesn't do any work?
+
+> [!success] 声音序列
+> | 片段 | 连读读音 | 语音现象 |
+> |------|---------|---------|
+> | "How come" | `/haʊ kʌm/` | 固定习语（= why），`come` 不重读 |
+> | "come he" | `/kʌm i/` | `he` 的 `/h/` 脱落只剩 `/i/`，与 `/m/` 连读（规则 #10 + #1） |
+> | 全句 | `/haʊ kʌm i/` | h 脱落 + 连读，三个词几乎连成一块 |
+
+### 65. I can't afford
+
+[[#句型速查|↑ 返回速查表]]
+
+> [!note] 连读音标
+> `/aɪ kænɾəˈfɔːrd/`（"can't" 的 `/t/` 在两元音间浊化为闪音 `/ɾ/`，直接与 "afford" 的 `/ə/` 连读；"afford" 首音节弱读 `/ə/`、重音在 `/ˈfɔːrd/`）
+>
+> 涉及规则：#6 浊化闪音（can't 的 `/t/` → `/ɾ/`） · #1 辅音+元音连读（`/nɾ/` 与 `/ə/` 相连） · #4 弱读（afford → `/əˈfɔːrd/`）
+
+> [!example] 例句
+> - I can't afford a new car.
+> - I can't afford to lose this chance.
+> - I can't afford that right now.
+> - I can't afford to waste any more time.
+
+> [!success] 声音序列
+> | 片段 | 连读读音 | 语音现象 |
+> |------|---------|---------|
+> | "I" | `/aɪ/` | 短促 |
+> | "can't" | `/kænt/` → `/kænɾ/` | 词尾 `/t/` 在两元音间浊化为闪音 `/ɾ/`（规则 #6） |
+> | "can't afford" | `/kænɾəˈfɔːrd/` | 闪音 `/ɾ/` 与 `afford` 的 `/ə/` 连读（规则 #1），`afford` 首音节弱读（规则 #4） |
+> | 全句 | `/aɪ kænɾəˈfɔːrd/` | 否定词 can't 保持重读，其余连成一块 |
+
+### 66. I was hoping
+
+[[#句型速查|↑ 返回速查表]]
+
+> [!note] 连读音标
+> `/aɪ wəz ˈhoʊpɪŋ/`（"was" 弱读 `/wəz/`，`/z/` 与 "hoping" 的 `/h/` 连读；"hoping" 重音在首音节 `/ˈhoʊpɪŋ/`）
+>
+> 涉及规则：#4 弱读（was → `/wəz/`） · #1 辅音+元音连读（`/z/` 与 `/h/` 相连）
+
+> [!example] 例句
+> - I was hoping you could help me.
+> - I was hoping to see you today.
+> - I was hoping for a better result.
+> - I was hoping we could talk about this.
+
+> [!success] 声音序列
+> | 片段 | 连读读音 | 语音现象 |
+> |------|---------|---------|
+> | "I" | `/aɪ/` | 短促 |
+> | "was" | `/wəz/` | 弱读，`/æ/` → `/ə/`（规则 #4） |
+> | "was hoping" | `/wəz ˈhoʊpɪŋ/` | `/z/` 与 `/h/` 连读（规则 #1） |
+> | 全句 | `/aɪ wəz ˈhoʊpɪŋ/` | was 弱读，hoping 重读，语气委婉 |
+
+### 67. You might wanna
+
+[[#句型速查|↑ 返回速查表]]
+
+> [!note] 连读音标
+> `/jə ˈmaɪɾ ˈwɑːnə/`（"you" 弱读 `/jə/`，"might" 词尾 `/t/` 在元音/滑音前击穿为闪音 `/ɾ/`，"want to" 缩约为 "wanna" `/ˈwɑːnə/`）
+>
+> 涉及规则：#4 弱读（you → `/jə/`, wanna → `/ˈwɑːnə/`） · #6 浊化闪音（might 的 `/t/` → `/ɾ/`） · #7 省音（want to → wanna，t 省略）
+
+> [!example] 例句
+> - You might wanna check that again.
+> - You might wanna sit down for this.
+> - You might wanna take a break.
+
+> [!success] 声音序列
+> | 片段 | 连读读音 | 语音现象 |
+> |------|---------|---------|
+> | "You" | `/jə/` | 弱读（规则 #4） |
+> | "might" | `/maɪɾ/` | 词尾 `/t/` 击穿为闪音 `/ɾ/`（规则 #6） |
+> | "wanna" | `/ˈwɑːnə/` | `want to` 缩约，`/t/` 省读，`to` 弱读 `/ə/`（规则 #7 + #4） |
+> | 全句 | `/jə ˈmaɪɾ ˈwɑːnə/` | 建议口吻，语速自然 |
+
+### 68. You might not wanna
+
+[[#句型速查|↑ 返回速查表]]
+
+> [!note] 连读音标
+> `/jə ˈmaɪɾ nɑː ˈwɑːnə/`（"you" 弱读 `/jə/`，"might" 词尾 `/t/` 击穿 `/ɾ/`，"not" 省音 `/nɑː/`，"wanna" 同前 `/ˈwɑːnə/`）
+>
+> 涉及规则：#4 弱读（you → `/jə/`, wanna → `/ˈwɑːnə/`） · #6 浊化闪音（might 的 `/t/` → `/ɾ/`） · #7 省音（not → `/nɑː/`, want to → wanna）
+
+> [!example] 例句
+> - You might not wanna do that.
+> - You might not wanna miss this chance.
+> - You might not wanna hear the answer.
+
+> [!success] 声音序列
+> | 片段 | 连读读音 | 语音现象 |
+> |------|---------|---------|
+> | "You" | `/jə/` | 弱读（规则 #4） |
+> | "might" | `/maɪɾ/` | 词尾 `/t/` 击穿为闪音 `/ɾ/`（规则 #6） |
+> | "not" | `/nɑː/` | `/t/` 完全省略（规则 #7） |
+> | "wanna" | `/ˈwɑːnə/` | `want to` 缩约（规则 #7 + #4） |
+> | 全句 | `/jə ˈmaɪɾ nɑː ˈwɑːnə/` | 否定建议，语气委婉 |
+
+### 69. There's nothing to
+
+[[#句型速查|↑ 返回速查表]]
+
+> [!note] 连读音标
+> `/ðerz ˈnʌθɪŋ tə/`（"There's" = There is 缩约 `/ðerz/`，"nothing" 重音在首音节 `/ˈnʌθɪŋ/`，"to" 弱读 `/tə/`）
+>
+> 涉及规则：#8 缩约 → /ðerz/ · #4 弱读 → /tə/ · #1 辅音+元音连读（无特殊连读现象，/ŋ/ 与 /t/ 正常相接）
+
+> [!example] 例句
+> - There's nothing to worry about.
+> - There's nothing to do but wait.
+> - There's nothing to say.
+> - There's nothing to lose.
+
+> [!success] 声音序列
+> | 片段 | 连读读音 | 语音现象 |
+> |------|---------|---------|
+> | "There's" | `/ðerz/` | There is 缩约（规则 #8） |
+> | "nothing" | `/ˈnʌθɪŋ/` | 重读首音节 |
+> | "to" | `/tə/` | 弱读（规则 #4） |
+> | 全句 | `/ðerz ˈnʌθɪŋ tə/` | 陈述语气，语速平缓 |
+
+### 70. I'm running out of
+
+[[#句型速查|↑ 返回速查表]]
+
+> [!note] 连读音标
+> `/aɪm ˈrʌnɪŋ ˈaʊɾ əv/`（"I'm" 缩约 `/aɪm/`，"running" 重读 `/ˈrʌnɪŋ/`，"out of" 中 "out" 词尾 `/t/` 击穿为闪音 `/ɾ/` 与 "of" 的 `/əv/` 连读）
+>
+> 涉及规则：#8 缩约 → /aɪm/ · #6 浊化闪音 → /aʊɾ/ · #1 辅音+元音连读（/ɾ/ + /əv/） · #4 弱读 → /əv/
+
+> [!example] 例句
+> - I'm running out of time.
+> - I'm running out of patience.
+> - I'm running out of ideas.
+> - I'm running out of money.
+
+> [!success] 声音序列
+> | 片段 | 连读读音 | 语音现象 |
+> |------|---------|---------|
+> | "I'm" | `/aɪm/` | I am 缩约（规则 #8） |
+> | "running" | `/ˈrʌnɪŋ/` | 重读首音节 |
+> | "out of" | `/ˈaʊɾ əv/` | `out` 尾 `/t/` 击穿 `/ɾ/` 与 `of` 连读（规则 #6 + #1），`of` 弱读 `/əv/`（规则 #4） |
+> | 全句 | `/aɪm ˈrʌnɪŋ ˈaʊɾ əv/` | 焦虑/紧迫语气，连读紧凑 |
+
+### 71. You don't have to
+
+[[#句型速查|↑ 返回速查表]]
+
+> [!note] 连读音标
+> `/jə ˈdoʊn hæf tə/`（"you" 弱读 `/jə/`，"don't" 的 `/t/` 省读 `/doʊn/`，"have" 弱读为 `/hæf/`（h 保留，v 不浊化，因后接 /t/），"to" 弱读 `/tə/`）
+>
+> 涉及规则：#4 弱读 → /jə/、/hæf/、/tə/ · #7 省音 → /doʊn/ · #6 浊化（have 的 v 在辅音前不浊化，保留 /f/，to 的 /t/ 与前连读）
+
+> [!example] 例句
+> - You don't have to worry about it.
+> - You don't have to come if you're busy.
+> - You don't have to decide right now.
+> - You don't have to explain everything.
+
+> [!success] 声音序列
+> | 片段 | 连读读音 | 语音现象 |
+> |------|---------|---------|
+> | "You" | `/jə/` | 弱读（规则 #4） |
+> | "don't" | `/doʊn/` | `/t/` 完全省略（规则 #7） |
+> | "have to" | `/hæf tə/` | `have` 受后接 `/t/` 影响读作 `/hæf/`，`to` 弱读 `/tə/`（规则 #4） |
+> | 全句 | `/jə ˈdoʊn hæf tə/` | 免除语气，语速自然 |
+
+### 72. I'm used to
+
+[[#句型速查|↑ 返回速查表]]
+
+> [!note] 连读音标
+> `/aɪm ˈjuːst tə/`（"I'm" 缩约 `/aɪm/`，"used" 读 `/juːst/`——/s/ 不浊化因后接 /t/，"to" 弱读 `/tə/`；used to 固定搭配常连读为 `/ˈjuːstə/`）
+>
+> 涉及规则：#8 缩约 → /aɪm/ · #4 弱读 → /tə/ · #1 连读（/st/ + /tə/ → /stə/）
+
+> [!example] 例句
+> - I'm used to getting up early.
+> - I'm used to the noise now.
+> - I'm used to working late.
+> - I'm used to it by now.
+
+> [!success] 声音序列
+> | 片段 | 连读读音 | 语音现象 |
+> |------|---------|---------|
+> | "I'm" | `/aɪm/` | I am 缩约（规则 #8） |
+> | "used" | `/juːst/` | /s/ 不浊化，后接 /t/（规则 #4） |
+> | "used to" | `/ˈjuːstə/` | /st/ 与 /tə/ 连读（规则 #1） |
+> | 全句 | `/aɪm ˈjuːstə/` | 陈述习惯，语速平缓 |
+
+### 73. You'll get used to
+
+[[#句型速查|↑ 返回速查表]]
+
+> [!note] 连读音标
+> `/jəl ˈɡeɾ ˈjuːst tə/`（"You'll" 缩约 `/jəl/`，"get" 词尾 `/t/` 击穿为闪音 `/ɾ/` 与 "used" 的 `/uː/` 连读，"used to" 同前 `/ˈjuːstə/`）
+>
+> 涉及规则：#8 缩约 → /jəl/ · #6 浊化闪音 → /ɡeɾ/ · #1 连读（/ɾ/ + /uː/） · #4 弱读 → /tə/
+
+> [!example] 例句
+> - You'll get used to it quickly.
+> - You'll get used to the schedule.
+> - You'll get used to waking up early.
+> - You'll get used to the new system.
+
+> [!success] 声音序列
+> | 片段 | 连读读音 | 语音现象 |
+> |------|---------|---------|
+> | "You'll" | `/jəl/` | You will 缩约（规则 #8） |
+> | "get" | `/ɡeɾ/` | 词尾 `/t/` 击穿 `/ɾ/`（规则 #6） |
+> | "get used" | `/ɡeɾ ˈjuːst/` | 闪音 `/ɾ/` 与 used 连读（规则 #1） |
+> | "used to" | `/ˈjuːstə/` | 固定连读（规则 #1 + #4） |
+> | 全句 | `/jəl ˈɡeɾ ˈjuːstə/` | 鼓励语气，连读紧凑 |
+
+### 74. How are you gonna
+
+[[#句型速查|↑ 返回速查表]]
+
+> [!note] 连读音标
+> `/haʊ ər jə ˈɡʌnə/`（"How" 重读，"are" 弱读 `/ər/`，"you" 弱读 `/jə/`，"going to" 缩约为 "gonna" `/ˈɡʌnə/`）
+>
+> 涉及规则：#4 弱读 → /ər/、/jə/、/ˈɡʌnə/ · #8 缩约 → gonna · #1 连读（/r/ + /jə/）
+
+> [!example] 例句
+> - How are you gonna do that?
+> - How are you gonna explain this?
+> - How are you gonna handle it?
+> - How are you gonna pay for it?
+
+> [!success] 声音序列
+> | 片段 | 连读读音 | 语音现象 |
+> |------|---------|---------|
+> | "How" | `/haʊ/` | 重读 |
+> | "are" | `/ər/` | 弱读（规则 #4） |
+> | "are you" | `/ər jə/` | /r/ 与 /j/ 连读（规则 #1） |
+> | "you gonna" | `/jə ˈɡʌnə/` | you 弱读，gonna 缩约（规则 #4 + #8） |
+> | 全句 | `/haʊ ər jə ˈɡʌnə/` | 询问计划/方式，语速自然 |
+
+### 75. I wouldn't call it a
+
+[[#句型速查|↑ 返回速查表]]
+
+> [!note] 连读音标
+> `/aɪ ˈwʊdn̩ kɔːl ɪɾ ə/`（"I" 重读，"wouldn't" 省音 `/ˈwʊdn̩/`——/t/ 脱落、/n/ 成音节化，"call" 重读，"it" 词尾 `/t/` 击穿为闪音 `/ɾ/` 与 "a" 的 `/ə/` 连读）
+>
+> 涉及规则：#7 省音 → /wʊdn̩/ · #6 浊化闪音 → /ɪɾ/ · #1 连读（/ɾ/ + /ə/） · #4 弱读 → /ə/
+
+> [!example] 例句
+> - I wouldn't call it a problem.
+> - I wouldn't call it a success yet.
+> - I wouldn't call it a failure either.
+> - I wouldn't call it a waste of time.
+
+> [!success] 声音序列
+> | 片段 | 连读读音 | 语音现象 |
+> |------|---------|---------|
+> | "I" | `/aɪ/` | 重读 |
+> | "wouldn't" | `/ˈwʊdn̩/` | `/t/` 省略，`/n/` 成音节化（规则 #7） |
+> | "call" | `/kɔːl/` | 重读 |
+> | "it a" | `/ɪɾ ə/` | `it` 尾 `/t/` 击穿 `/ɾ/` 与 `a` 连读（规则 #6 + #1） |
+> | 全句 | `/aɪ ˈwʊdn̩ kɔːl ɪɾ ə/` | 否定判断，语气平缓 |
+
+### 76. This is the ...est I've ever
+
+[[#句型速查|↑ 返回速查表]]
+
+> [!note] 连读音标
+> `/ðɪs ɪz ðə ...ɪst aɪˈvɛvər/`（"This is the" 弱读连读 `/ðɪsɪzðə/`，最高级后缀 -est 读 `/ɪst/`，"I've" 缩约 `/aɪv/`，"ever" 弱读 `/ˈɛvər/`，**I've 的 /v/ 与 ever 的 /ɛ/ 连读** → `/aɪˈvɛvər/`）
+>
+> 涉及规则：#1 连读 → /ðɪsɪzðə/、/aɪˈvɛvər/ · #8 缩约 → I've /aɪv/ · #4 弱读 → ever /ˈɛvər/ · #9 连读 r（ever 后接元音时）
+
+> [!example] 例句
+> - This is the best I've ever had.
+> - This is the hardest I've ever worked.
+> - This is the most fun I've ever had.
+> - This is the longest I've ever waited.
+
+> [!success] 声音序列
+> | 片段 | 连读读音 | 语音现象 |
+> |------|---------|---------|
+> | "This is the" | `/ðɪs ɪz ðə/` | 三词连读，is 弱读 /ɪz/，the 弱读 /ðə/（规则 #1 + #4） |
+> | "...est" | `/ɪst/` | 最高级后缀，重读 |
+> | "I've ever" | `/aɪˈvɛvər/` | I've 缩约 /aɪv/，**/v/ 连读 ever 的 /ɛ/** → /aɪˈvɛvər/，ever 弱读 /ˈɛvər/（规则 #1 + #8 + #4） |
+> | 全句 | `/ðɪs ɪz ðə bɛst aɪˈvɛvər/` | 最高级强调，语气肯定 |
+
+### 77. There's no use in doing
+
+[[#句型速查|↑ 返回速查表]]
+
+> [!note] 连读音标
+> `/ðerz noʊ juːs ɪn ˈduːɪŋ/`（"There's" = There is 缩约 `/ðerz/`，"no" 重读，"use" 弱读 `/juːs/`，"in" 弱读 `/ɪn/`，"doing" 重读 `/ˈduːɪŋ/`）
+>
+> **两种读法**（口语中 `in` 常省略）：
+> - 含 in：`/ðerz noʊ juːs ɪn ˈduːɪŋ/`（in 弱读 `/ɪn/`，与 doing 连读）
+> - 省略 in：`/ðerz noʊ juːs ˈduːɪŋ/`（直接 `use` 与 `doing` 连读）
+>
+> 涉及规则：#8 缩约 → /ðerz/ · #4 弱读 → /juːs/、/ɪn/ · #1 连读 → /ɪn ˈduːɪŋ/ 或 /juːs ˈduːɪŋ/ · #7 省音（in → /ən/，快速口语）
+
+> [!example] 例句
+> - There's no use in trying.
+> - There's no use in crying over spilled milk.
+> - There's no use in worrying about it.
+> - There's no use in asking why.
+
+> [!success] 声音序列
+> | 片段 | 连读读音 | 语音现象 |
+> |------|---------|---------|
+> | "There's" | `/ðerz/` | There is 缩约（规则 #8） |
+> | "no use" | `/noʊ juːs/` | no 重读，use 弱读（规则 #4） |
+> | "use in doing" | `/juːs ɪn ˈduːɪŋ/` | in 弱读 `/ɪn/`，与 doing 连读（规则 #1 + #4） |
+> | "use doing" | `/juːs ˈduːɪŋ/` | 省略 in，直接连读（规则 #1） |
+> | 全句 | `/ðerz noʊ juːs ɪn ˈduːɪŋ/` | 陈述无奈，语速自然 |
+
+### 78. Have you ever heard about/of
+
+[[#句型速查|↑ 返回速查表]]
+
+> [!note] 连读音标
+> `/həv jə ˈɛvər hɜːrd əˈbaʊt/`（about 变体；"of" 变体 → `/həv jə ˈɛvər hɜːrd əv/`）
+>
+> - `have` 弱读 `/həv/`（句首弱读助动词，不读作 /hæv/）
+> - `you` 弱读 `/jə/`
+> - `ever` 保留完整读音 `/ˈɛvər/`（非功能词，但语速快时首音节略弱）
+> - `heard` 重读 `/hɜːrd/`，词尾 `/d/` 与下词首元音相连
+> - `about` 弱读 `/əˈbaʊt/`；`of` 弱读 `/əv/`（口语也常读 `/ʌv/`，快速时尾部 v 可省）
+>
+> 涉及规则：#4 弱读 → /həv/、/jə/、/əˈbaʊt/、/əv/ · #1 连读 → `/hɜːrd əˈbaʊt/`、`/hɜːrd əv/`（`/d/` + 元音） · #2 元音+元音滑音（ever heard 间无滑音，避免误插入）
+
+> [!example] 例句
+> - Have you ever heard of the Great Wall?
+> - Have you ever heard about the new project?
+> - Have you ever heard of this before?
+> - Have you ever heard about what happened yesterday?
+
+> [!success] 声音序列
+> | 片段 | 连读读音 | 语音现象 |
+> |------|---------|---------|
+> | "Have you" | `/həv jə/` | have 弱读 `/həv/`，you 弱读 `/jə/`（规则 #4） |
+> | "ever" | `/ˈɛvər/` | 保留完整读音，首音节略弱（规则 #4 倾向） |
+> | "ever heard" | `/ˈɛvər hɜːrd/` | `/r/` 后接 `/h/`（辅音），**不做连读 r** |
+> | "heard about/of" | `/hɜːrd əˈbaʊt/`、`/hɜːrd əv/` | `/d/` 与首元音相连（规则 #1） |
+> | 全句（about） | `/həv jə ˈɛvər hɜːrd əˈbaʊt/` | 询问对方是否听说过，语气随意 |
+> | 全句（of） | `/həv jə ˈɛvər hɜːrd əv/` | 同上，of 更口语、更弱化 |
+
+### 79. I'm about to do
+
+[[#句型速查|↑ 返回速查表]]
+
+> [!note] 连读音标
+> `/aɪm əˈbaʊtə duː/`（"I'm" 缩约 `/aɪm/`；"about" 弱读首音节 `/əˈbaʊt/`；"to" 弱读 `/tə/`；"about to" 快速口语常把两个 /t/ 合并成一个，读作 `/əˈbaʊtə/`；"do" 重读 `/duː/`）
+>
+> 涉及规则：#8 缩约 → I'm /aɪm/ · #4 弱读 → about /əˈbaʊt/、to /tə/ · #7 省音 → about to 两个 /t/ 合并，省去一个
+
+> [!example] 例句
+> - I'm about to leave.
+> - I'm about to do it.
+> - I'm about to go home.
+> - I'm about to eat dinner.
+
+> [!success] 声音序列
+> | 片段 | 连读读音 | 语音现象 |
+> |------|---------|---------|
+> | "I'm" | `/aɪm/` | I am 缩约（规则 #8） |
+> | "about" | `/əˈbaʊt/` | 首音节弱读（规则 #4） |
+> | "about to" | `/əˈbaʊtə/` | 两个 /t/ 合并为一个，省去一个（规则 #7） |
+> | "to do" | `/tə duː/` | to 弱读 /tə/，do 重读 /duː/（规则 #4） |
+> | 全句 | `/aɪm əˈbaʊtə duː/` | "正要……"，语气自然紧凑 |
+
+### 80. What do you say we
+
+[[#句型速查|↑ 返回速查表]]
+
+> [!note] 连读音标
+> `/wʌdəjə ˈseɪ wi/`（"What do you" 中 what 的 /t/ 在 "do you" 前略读，与 /d/ 同化成 /d/，整块读成 "whaddya" `/wʌdəjə/`；"say" 重读 `/seɪ/`；"we" 弱读 `/wi/`）
+>
+> 涉及规则：#4 弱读（you → /jə/，we → /wi/） · #3 同化（what 的 /t/ 略读浊化为 /d/，与 do you 同化 → /wʌdəjə/） · #1 连读（/seɪ wi/）
+
+> [!example] 例句
+> - What do you say we grab a coffee?
+> - What do you say we call it a day?
+> - What do you say we take a break?
+
+> [!success] 声音序列
+> | 片段 | 连读读音 | 语音现象 |
+> |------|---------|---------|
+> | "What do you" | `/wʌdəjə/` | what 的 /t/ 略读，浊化为 /d/，与 do you 同化成 "whaddya"（规则 #3 + #4） |
+> | "say" | `/seɪ/` | 重读 |
+> | "we" | `/wi/` | 弱读（规则 #4） |
+> | 全句 | `/wʌdəjə ˈseɪ wi/` | 建议口吻，say + we 连读（规则 #1） |
+
+### 81. You don't know anything about
+
+[[#句型速查|↑ 返回速查表]]
+
+> [!note] 连读音标
+> `/jə doʊn noʊ əˈnɪθɪŋ əˈbaʊt/`（"you" 弱读 `/jə/`；"don't" 的 /t/ 省读 `/doʊn/`；"anything" 首音节弱读 `/əˈnɪθɪŋ/`；"about" 首音节弱读 `/əˈbaʊt/`）
+>
+> 涉及规则：#4 弱读（you → /jə/、anything → /əˈnɪθɪŋ/、about → /əˈbaʊt/） · #7 省音（don't → /doʊn/） · #1 连读（/n/ + /ə/、/θɪŋ/ + /ə/）
+
+> [!example] 例句
+> - You don't know anything about this project.
+> - You don't know anything about the new policy.
+> - You don't know anything about how hard I've worked.
+
+> [!success] 声音序列
+> | 片段 | 连读读音 | 语音现象 |
+> |------|---------|---------|
+> | "you" | `/jə/` | 弱读（规则 #4） |
+> | "don't" | `/doʊn/` | /t/ 省略（规则 #7） |
+> | "know" | `/noʊ/` | 重读，/k/ 不发音 |
+> | "anything" | `/əˈnɪθɪŋ/` | 首音节弱读（规则 #4） |
+> | "about" | `/əˈbaʊt/` | 首音节弱读（规则 #4） |
+> | 全句 | `/jə doʊn noʊ əˈnɪθɪŋ əˈbaʊt/` | 强调"你什么都不知道"，语气肯定 |
+
+### 82. What am I trying to say is
+
+[[#句型速查|↑ 返回速查表]]
+
+> [!note] 连读音标
+> `/wʌt əm aɪ ˈtraɪɪŋ tə sɪz/`（"What am I" 中 what 的 /t/ 在元音间浊化为 /ɾ/，整块读成 "what am I trying to say is"）
+
+> 涉及规则：#3 同化 → what 的 /t/ → /ɾ/ · #4 弱读 → am → /aɪ/、you → /jə/、is → /ɪs/ · #1 连读 → /ɾ sɪz/ · #7 省音 → "say is" 两个 /s/ 合并
+
+> [!example] 例句
+> - What am I trying to say is I need more time to finish this.
+> - What am I trying to say is we should reconsider the plan.
+> - What am I trying to say is I don't agree with this decision.
+
+> [!success] 声音序列
+> | 片段 | 连读读音 | 语音现象 |
+> |------|---------|---------|
+> | "What am I" | `/wʌt əm/` | what 的 /t/ 浊化为 /ɾ/（规则 #6），am 弱读 /aɪ/（规则 #4） |
+> | "trying" | `/ˈtrɪŋ/` | 重读 |
+> | "to say is" | `/sɪz/` | "to" 弱读 /tə/，say 重读，is 弱读 /ɪs/（规则 #4） |
+> | 全句 | `/wʌt əm ˈtraɪɪŋ tə sɪz/` | 强调"我想说……"，语气自然紧凑 |
+
+### 83. I'd rather do sth.
+
+[[#句型速查|↑ 返回速查表]]
+
+> [!note] 连读音标
+> `/aɪd ˈræðər duː sʌmθɪŋ/`（"I'd" = I would 缩约 `/aɪd/` · "rather" 重读 `/ˈræðər/` · "do" 重读 `/duː/` · "sth." = something 弱读 `/sʌmθɪŋ/`）
+
+> **三种形式**：
+> - 肯定：`/aɪd ˈræðər duː sʌmθɪŋ/`（I'd rather do sth.）
+> - 对比：`/aɪd ˈræðər duː sʌmθɪŋ ðən duː sʌmθɪŋ/`（I'd rather do sth. than do sth.，than 弱读 `/ðən/`）
+> - 否定：`/aɪd nɑːt ˈræðər duː sʌmθɪŋ/`（I'd not rather do sth.，更地道说法多用 I'd rather not do sth. → `/aɪd ˈræðər nɑːt duː sʌmθɪŋ/`）
+
+> [!example] 例句
+> - I'd rather do homework tonight.
+> - I'd rather do homework than watch TV.
+> - I'd rather not do this today.
+
+> [!success] 声音序列
+> | 片段 | 连读读音 | 语音现象 |
+> |------|---------|---------|
+> | "I'd" | `/aɪd/` | I would 缩约（规则 #8） |
+> | "rather" | `/ˈræðər/` | 重读，/ð/ 浊辅音 |
+> | "do sth" | `/duː sʌmθɪŋ/` | do 重读，sth 弱读 /sʌmθɪŋ/（规则 #4） |
+> | "than do" | `/ðən duː/` | than 弱读 `/ðən/`，与 do 连读（规则 #1 + #4） |
+> | 全句 | `/aɪd ˈræðər duː sʌmθɪŋ/` | "宁愿……"，语气自然紧凑 |
+
+### 84. Maybe we can/could
+
+[[#句型速查|↑ 返回速查表]]
+
+> [!note] 连读音标
+> `/mɛb iː w ɪ kæn/`（"Maybe" = /mɛb/，"we" = /iː/，"can" = /kæn/，"could" = /kʊd/）
+
+> [!example] 例句
+> - Maybe we can do it tonight.
+> - Maybe we can't do this today.
+> - Maybe we should try something new.
+
+> [!success] 声音序列
+> | 片段 | 连读读音 | 语音现象 |
+> |------|---------|---------|
+> | "Maybe we" | `/mɛb iː w/` | 连读，we 弱读 /iː/（规则 #4） |
+> | "we can" | `/w ɪ kæn/` | can 弱读 /kæn/（规则 #4） |
+> | "we could" | `/w ɪ kʊd/` | could 弱读 /kʊd/（规则 #4） |
+> | 全句 | `/mɛb iː w ɪ kæn/` | "也许……"，语气不确定 |
+
+## 个人想法
+> | 片段 | 连读读音 | 语音现象 |
+> |------|---------|---------|
+> | "I'd" | `/aɪd/` | I would 缩约（规则 #8） |
+> | "rather" | `/ˈræðər/` | 重读，/ð/ 浊辅音 |
+> | "do sth" | `/duː sʌmθɪŋ/` | do 重读，sth 弱读 /sʌmθɪŋ/（规则 #4） |
+> | "than do" | `/ðən duː/` | than 弱读 `/ðən/`，与 do 连读（规则 #1 + #4） |
+> | 全句 | `/aɪd ˈræðər duː sʌmθɪŋ/` | "宁愿……"，语气自然紧凑 |
+
 ## 个人想法
 
 > [!quote] 练习建议
-> 连读的关键不是背规则，而是"整块"模仿——把 `What do you`、`Why don't you` 当成一个单词来练（如 "Whaddya"、"dontcha"），反复跟读直到脱口而出。建议把这 58 个句型配例句录成录音，先慢速练准每个连读点，再逐步提速到母语者语速。
+> 连读的关键不是背规则，而是"整块"模仿——把 `What do you`、`Why don't you` 当成一个单词来练（如 "Whaddya"、"dontcha"），反复跟读直到脱口而出。建议把这 84 个句型配例句录成录音，先慢速练准每个连读点，再逐步提速到母语者语速。
 
 ## 原文链接
 
