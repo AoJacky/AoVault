@@ -1,0 +1,28 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"name": "FW_FPGA",
+			"path": "C:\\szy\\01_CodeSpace\\NewRepo\\FW_FPGA"			
+		},
+		{
+			"name": "Venus_Servo_FPGA",
+			"path": "C:\\szy\\01_CodeSpace\\NewRepo\\Venus_Servo_FPGA"
+		},
+		{
+			"name": "Venus_Servo_SW",
+			"path": "C:\\szy\\01_CodeSpace\\NewRepo\\Venus_Servo_SW"
+		},
+		{
+			"name": "Σ-7",
+			"path": "C:\\szy\\01_CodeSpace\\NewRepo\\Σ-7"
+		},
+
+	],
+	"settings": {
+		"workbench.colorTheme": "Tomorrow Night Blue",
+		"editor.formatOnSave": true
+	}
+}

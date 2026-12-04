@@ -1,0 +1,11 @@
+{
+	"folders": [
+		{
+			"path": "C:\\szy\\01_CodeSpace\\Python"
+		}
+	],
+	"settings": {
+		"cmake.ignoreCMakeListsMissing": true,
+		"editor.formatOnSave": true // 启用保存时自动格式化
+	}
+}

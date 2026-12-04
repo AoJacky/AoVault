@@ -1,0 +1,24 @@
+{
+	"folders": [
+		{
+			"path": "C:\\szy\\01_CodeSpace\\Verify"
+		}
+	],
+	"settings": {
+		"cmake.ignoreCMakeListsMissing": true,
+		"editor.formatOnSave": true, // 启用保存时自动格式化
+		"[c]": {
+			"editor.defaultFormatter": "xaver.clang-format" // 为 C 文件指定 clang-format
+		},
+		"[cpp]": {
+			"editor.defaultFormatter": "xaver.clang-format" // 为 C++ 文件指定 clang-format
+		},
+		"clang-format.style": "file",
+		"files.associations": {
+			"singedconvert.h": "c",
+			"stdtypeinc.h": "c",
+			"stdint.h": "c",
+			"stdio.h": "c"
+		} // 使用 .clang-format 文件中的格式化规则
+	}
+}

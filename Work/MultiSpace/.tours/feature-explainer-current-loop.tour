@@ -1,0 +1,70 @@
+{
+  "$schema": "https://aka.ms/codetour-schema",
+  "title": "E550 电流环参数导航",
+  "description": "简短源码导航：从参数来源到 MCU 配置及 FPGA D/Q 电流环。理论、公式和示例见 docs/e550-current-loop-pi.md。",
+  "steps": [
+    {
+      "file": "01-E550-MCU-FPGA.code-workspace",
+      "line": 2,
+      "description": "工作区包含 MCU 与 FPGA 两个独立仓库。本导览只负责导航参数链路；详细技术解释已整理为 docs/e550-current-loop-pi.md。"
+    },
+    {
+      "file": "..\\E550\\Mars_Servo_SW\\Application\\Common\\Source\\MotorControl\\ControlComponents\\Function\\MTRS.c",
+      "line": 74,
+      "description": "电机数据选择内置表、用户输入或编码器。先确定实际数据来源，才能解释后续 PI 配置值。"
+    },
+    {
+      "file": "..\\E550\\Mars_Servo_SW\\Application\\Common\\Source\\MotorControl\\Configuration\\CFG_MotorRating.c",
+      "line": 891,
+      "description": "这里是一个内置电机参数项。它仅是该型号的示例，不代表现场设备一定使用这些值。"
+    },
+    {
+      "file": "..\\E550\\Mars_Servo_SW\\Application\\Common\\Source\\MotorControl\\ControlComponents\\Function\\ENC_SmartAbs.c",
+      "line": 650,
+      "description": "SmartAbs MTP 成功读取后会把电流环参数写进电机参数结构，是另一条参数来源路径。"
+    },
+    {
+      "file": "..\\E550\\Mars_Servo_SW\\Application\\E550_EC_400_Firmware\\Include\\PanelParameterList.h",
+      "line": 342,
+      "description": "EC 400 参数组 17 定义电机数据源和带宽、解耦、Kp/Ki 系数等面板参数；编号可能因产品型号不同而异。"
+    },
+    {
+      "file": "..\\E550\\Mars_Servo_SW\\Application\\Common\\Source\\MotorControl\\ControlProcesses\\PROC_Init.c",
+      "line": 214,
+      "description": "启动初始化把电机和驱动器额定数据组合成 FPGA 配置输入。"
+    },
+    {
+      "file": "..\\E550\\Mars_Servo_SW\\Application\\Common\\Source\\MotorControl\\FPGA\\FPGA_Init.c",
+      "line": 377,
+      "description": "SysConfig 按电流环模式计算 KpIdq、KiIdq，并写入 FPGA 参数寄存器；公式见 docs/e550-current-loop-pi.md。"
+    },
+    {
+      "file": "..\\E550\\Mars_Servo_SW\\Application\\Common\\Source\\MotorControl\\ControlProcesses\\PROC_Interaction.c",
+      "line": 671,
+      "description": "编码器 MTP 更新回调会刷新参数并重新配置 FPGA 电流环。"
+    },
+    {
+      "file": "..\\E550\\Mars_Servo_FPGA\\src\\McuInterface\\RWReg\\WriteReg1.v",
+      "line": 261,
+      "description": "FPGA 写寄存器将 MCU 配置结果接入 KpFoc 和 KiFoc。"
+    },
+    {
+      "file": "..\\E550\\Mars_Servo_FPGA\\src\\MotorCtrl\\LoopControl\\CurLoop\\FOC\\FocSwitch.v",
+      "line": 339,
+      "description": "这里按运行模式将 PI 系数和积分误差限幅送给 D/Q 轴。"
+    },
+    {
+      "file": "..\\E550\\Mars_Servo_FPGA\\src\\MotorCtrl\\LoopControl\\CurLoop\\FOC\\FocTop.v",
+      "line": 207,
+      "description": "D/Q 两个 FocRegu 调节器在这里实例化，具体定点计算见 docs/e550-current-loop-pi.md。"
+    },
+    {
+      "file": "..\\E550\\Mars_Servo_FPGA\\src\\MotorCtrl\\LoopControl\\CurLoop\\FOC\\Decouple.v",
+      "line": 150,
+      "description": "电压限幅逻辑生成方向性抗积分饱和标志；它与 MCU 写入的 WindupCoeff 不应混为一谈。"
+    },
+    {
+      "description": "已完成从参数来源、初始化和寄存器下发到 FPGA 调节器的导航。详细理论、模式公式、数值示例及限幅行为见 docs/e550-current-loop-pi.md。"
+    }
+  ]
+}

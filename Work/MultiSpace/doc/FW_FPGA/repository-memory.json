@@ -1,0 +1,49 @@
+{
+  "repository": "C:\\szy\\01_CodeSpace\\FPGA\\FW_FPGA",
+  "reviewed_revision": "355453b",
+  "purpose": "FW_FPGA 仓库开发约束、规范及可追溯经验；后续任务开始时需重新核对当前版本和原始文件。",
+  "authority": {
+    "verilog_instructions": ".github\\instructions\\FPGA-develop.instructions.md",
+    "coding_standard": "doc\\verilog编码规范.md",
+    "design_specification": "doc\\FPGA design spec.docx",
+    "readme": "readme.md",
+    "ip_packaging": "doc\\IP封装流程-V0.10.docx",
+    "test_workflow": "doc\\仿真和测试脚本说明.md",
+    "scripts": "doc\\功能脚本使用方法.md"
+  },
+  "coding": [
+    "综合 RTL 使用 Verilog-2001，UTF-8、LF、Consolas；4 空格缩进、不使用 Tab、每行不超过 100 字符。",
+    "模块与文件同名、小写下划线；端口使用 i_、o_、io_ 与低有效 _n 等语义前后缀；参数、本地常量及宏大写，内部信号小写并按功能命名。",
+    "时序逻辑使用非阻塞赋值，组合逻辑使用阻塞赋值和完整赋值；明确位宽及复位，避免组合反馈和在逻辑中生成时钟。",
+    "状态机规范采用 S_ 前缀及独热编码；参数化常量优先使用 parameter/localparam。模块接口按需要提供 ready/busy、valid、start/done。",
+    "异步单比特信号按规范使用两级同步；多比特跨域优先考虑双时钟 FIFO 及握手，并结合具体协议评估。",
+    "避免不可综合或不必要的高成本运算；规范要求慎用 for、禁止 while。新增模块附模块头及必要的状态、复杂算法说明。",
+    "以上是新设计的约束，不代表所有已有 RTL 均完全符合；修改现有代码需兼顾既有接口和行为。SystemVerilog 在现有测试台中出现，不等同于综合 RTL 语言要求。"
+  ],
+  "design_and_constraints": [
+    "设计规格描述伺服控制与接口、16 位复用并行 CPU 总线、可配置寄存器及可复用模块；设计目标不等于已实测性能或已实现功能。",
+    "项目为 jucu_01、macu_01、vecu_01；每项的 QSF 为对应器件、引脚、电气标准和源文件的权威工程配置，修改时逐项核对原理图与工程。",
+    "三个 SDC 以 FPGA_CLK 的 20 ns 周期为输入，并明确 120 MHz、240 MHz 派生时钟；SDC 将这两个时钟分入异步组，不能仅凭该约束推断物理时钟关系或 CDC 安全。",
+    "macu_01 和 vecu_01 的 SDC 还对并行总线特定路径设置 1.8 ns max delay；jucu_01 未包含这两条约束。各项目模块时钟声明亦不同，修改层次或 PLL 时须重新核对。",
+    "设计规格列出输入时钟 50 MHz、系统时钟 120/240/10 MHz 和部分受保护寄存器；具体变种、位定义、地址、复位值和写保护以对应规格与当前 RTL 联合确认。",
+    "新增模块按 README 补充设计规格及功能、边界、随机等单元测试；变更涉及寄存器映射、时钟、复位或工程文件时同步核查相关实现及文档。"
+  ],
+  "verification_workflow": [
+    "单元测试按 tb\\unit\\<模块> 组织，参考已有测试台与 _sim.do、_sim.bat；ModelSim/Questa 提供 GUI、-c、-batch 模式，失败须返回非零。",
+    "格式检查使用 script\\code_format.bat -check；README 中的 code-format.bat 与当前实际文件名不一致。",
+    "单目标 lint 使用 script\\verilator_lint\\lint_file.bat <文件> -batch；全量使用 lint_all.bat -batch，结合 .f 列表与经评审的 waivers.vlt。静态分析不能代替仿真、综合或时序分析。",
+    "三个 Quartus 工程有各自构建脚本；实际编译、约束覆盖、资源及 STA 结果需执行工具验证，不能仅以静态阅读宣称通过。",
+    "新源文件和工程的 QSF 与 lint .f 列表须同步维护；已有缺失引用不得在未确认设计意图前直接删除。"
+  ],
+  "verified_baseline_caveats": [
+    "在 355453b 静态核对时 jucu、macu、vecu 的 QSF 分别有 8、8、1 条 VERILOG_FILE 指向不存在的路径；原因待团队确认。",
+    "先前仓库分析记录 sdad_interface 的实际逻辑为占位及集成测试覆盖未确认；这些是版本相关观察，不是产品设计规范。",
+    "本次只阅读文档、RTL 样例和工程约束，未运行仿真、综合或时序分析。"
+  ],
+  "related_workspace_documents": [
+    "C:\\szy\\01_CodeSpace\\MultiSpace\\doc\\FW_FPGA\\CONVENTIONS.md",
+    "C:\\szy\\01_CodeSpace\\MultiSpace\\doc\\FW_FPGA\\ARCHITECTURE.md",
+    "C:\\szy\\01_CodeSpace\\MultiSpace\\doc\\FW_FPGA\\TESTING.md",
+    "C:\\szy\\01_CodeSpace\\MultiSpace\\doc\\FW_FPGA\\CONCERNS.md"
+  ]
+}
