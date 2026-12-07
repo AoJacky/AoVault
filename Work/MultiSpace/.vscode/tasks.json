@@ -59,7 +59,12 @@
         "panel": "dedicated",
         "clear": true
       },
-      "problemMatcher": []
+      "problemMatcher": [],
+			"options": {
+				"statusbar": {
+					"hide": true
+				}
+			},
     },
     {
       "label": "awesome-copilot: update server source",
@@ -79,7 +84,12 @@
         "panel": "dedicated",
         "clear": true
       },
-      "problemMatcher": []
+      "problemMatcher": [],
+      "options": {
+        "statusbar": {
+          "hide": true
+        }
+      }
     }
   ]
 }
