@@ -930,6 +930,24 @@ V2 的额外语义不是“为了增加端口”，而是分别解决事件有�
 顶层参数 `CHANNEL_NUM` 决定实例数量；当前产品先实例化两路，之后可扩展到三路或
 四路，而无需复制通道核心逻辑。
 
+为保持原产品接口兼容，V2 顶层必须继续保留原有 16 位 `TPCtrlWord`：
+
+```verilog
+input wire [15:0] i_tp_ctrl_word;
+```
+
+固定两路实例时沿用原位域：
+
+| 位域 | 含义 |
+| --- | --- |
+| `[2:0]` | CH0 触发源选择。 |
+| `[5:3]` | CH1 触发源选择。 |
+| `[15:6]` | 保留；V2 不得静默改变其含义。 |
+
+选择值仍按原方案解释：0 表示禁用，1～6 分别选择 DI0～DI5。值 7 在六输入产品
+中属于非法值，应报告错误，不能依赖数组越界行为。`TPCtrlWord` 是顶层兼容输入；
+单通道模块接收从该控制字拆出的 `i_source`、`i_enable` 等独立控制信号。
+
 ```text
 物理 DI
    |
@@ -1006,6 +1024,11 @@ module touch_probe_channel #(
 以及和寄存器定义逐项核对：
 
 ```verilog
+wire [2:0] ch0_source = i_tp_ctrl_word[2:0];
+wire [2:0] ch1_source = i_tp_ctrl_word[5:3];
+wire       ch0_enable = (i_tp_ctrl_word[2:0] != 3'd0);
+wire       ch1_enable = (i_tp_ctrl_word[5:3] != 3'd0);
+
 touch_probe_channel #(
     .CHANNEL_ID(0),
     .DI_NUM(DI_NUM),
@@ -1043,6 +1066,9 @@ touch_probe_channel #(
 缩短代码让两路共享 FIFO 或快照。
 
 ##### 方法 B：参数化 `generate for` 实例化
+
+采用原 `TPCtrlWord` 时，前两路仍固定映射 `[2:0]` 和 `[5:3]`；超过两路后需要
+由扩展控制寄存器提供来源选择，不能将原 16 位控制字的保留位私自解释为新通道。
 
 ```verilog
 genvar channel_index;
@@ -1227,6 +1253,7 @@ v1 中的 `pwm_period_count` 和 `pwm_abs_count` 只保留在兼容寄存器区�
 | --- | --- |
 | `TP_CAPABILITY` | 接口版本、通道数、DI 数、FIFO 深度、时间位宽、记录版本。 |
 | `TP_STATUS` | 每通道 `armed`、`active`、`single_complete`、FIFO 数量、快照有效和溢出。 |
+| `TPCtrlWord` | 保留原 16 位双通道 DI 选择字；`[2:0]` 为 CH0，`[5:3]` 为 CH1。 |
 | `TP_CONTROL` | enable、source、正沿、负沿、连续模式、同步 / 滤波模式。 |
 | `TP_COMMAND` | arm、disarm、fetch、ack、clear FIFO、clear overflow。 |
 | `TP_CONFIG_STATUS` | 配置确认、配置锁定、非法选择、ACK 序号不匹配。 |
@@ -1239,6 +1266,9 @@ v1 中的 `pwm_period_count` 和 `pwm_abs_count` 只保留在兼容寄存器区�
 
 软件启动时必须读取 `TP_CAPABILITY`，不兼容的 FPGA / MCU 组合应禁止 TouchProbe
 使能。不能仅凭相同寄存器地址推定寄存器格式兼容。
+
+`TP_CONTROL` 是 V2 的扩展控制区，不替换、重排或复用原 `TPCtrlWord`。软件和原
+兼容层仍按原位域读写 `TPCtrlWord`；V2 顶层将其拆分后送入相应单通道实例。
 
 推荐地址空间按通道号分段：
 

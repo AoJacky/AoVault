@@ -36,7 +36,7 @@ AoVault 包含四块内容：
 | 子目录 | 笔记数 | 内容 | 示例 |
 | ------ | ------ | ---- | ---- |
 | `Bug/` | 5 | 缺陷跟踪笔记 | BUG 918636、Bug 887502、Bug 899058 Review |
-| `Feature/` | 19 | 功能开发笔记，按功能再分 | `EnDat3/`（`Design/` 14、`Requiements/` 1、`汇报/` 1）、`LoadIden/` 2、`SmartAbs/` 1 |
+| `Feature/` | 21 | 功能开发笔记，按功能再分 | `EnDat3/`（`Design/` 16、`Requiements/` 1、`汇报/` 1）、`LoadIden/` 2、`SmartAbs/` 1 |
 | `FPGA/` | 1 | FPGA 相关工作笔记 | `未命名.md`（空占位，待补充） |
 | `MultiSpace/` | 84 | 多仓库工程工作区文档 | `Mars_Servo_SW` / `Mars_Servo_FPGA` / `Σ-7` 等文档、`.github/` 下的 agents、instructions、skills |
 | `Optimize/` | 2 | 优化改进笔记 | PR 审批中参数表冲突的解决方案、负载辨识行程曲线优化分析 |
@@ -87,3 +87,4 @@ AoVault 包含四块内容：
 - 2026-10-15：补录 2 篇 `电机控制/` 笔记《FOC算法总结》《电机初始相位》至索引，README 计数（169 → 171，`电机控制/` 50 → 52）。
 - 2026-10-16：新增《V/F控制硬件与感应电机工频直供》至 `电机控制/`，同步索引与 README 计数（171 → 172，`电机控制/` 52 → 53）。
 - 2026-12-04：按实际目录重写结构说明——顶层目录重命名 `工作/` → `Work/`、`知识库/` → `KnowledgeLib/`、`窄路/` → `NarrowGate/`；新增 `Work/MultiSpace/`（多仓库工程文档，84 篇）、`Work/Feature/EnDat3/汇报/`、`Work/Bug/BUG 918636.md`、`KnowledgeLib/工业总线/`（10 篇）；`电机控制/` 增至 55 篇，知识库合计 184 篇。此前记录的“未发现新增或修改的笔记”有误，予以更正。
+- 2026-12-08：新增《FW-USM 项目计划（基线）》至 `Work/Feature/EnDat3/Design/`；同步 `Feature/` 计数（19 → 21，`Design/` 14 → 16，含此前未计入的 `SCOPE C 时间.md`）。
