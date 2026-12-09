@@ -721,9 +721,9 @@ Z 源不使用两路 FPGA DI 时间戳：软件通过 `ENC_bTPPosLatched` 获取
 
 | 模块端口 | JUCU 信号 | 说明 |
 | --- | --- | --- |
-| `i_tp_sel1/2` | `reg_tp_ctrl[2:0]`、`reg_tp_ctrl[5:3]` | 分别选择两路触发源，0 禁用，1～6 选择 DI0～DI5。 |
+| `i_tp_ctrl_word` | `reg_tp_ctrl_word` | `[2:0]`、`[5:3]` 分别选择两路触发源，0 禁用，1～6 选择 DI0～DI5。 |
 | `i_di_sta` | `reg_di_sta[5:0]` | 使用 `digio_interface` 已滤波状态。 |
-| `i_pwm_dir` | `reg_tp_ctrl[6]` | 当前 JUCU 顶层未提供 PWM 自动方向信号，由控制寄存器显式提供。 |
+| `i_pwm_dir` | `1'b0` | 当前 JUCU 顶层未提供 PWM 方向信号，固定为 0。 |
 | `i_pwm_count` | `{1'b0, reg_pwm_crrcnt}` | 接入现有 PWM 反馈计数接口。 |
 | `i_pwm_period` | `reg_pwm_crrprd` | 接入现有 PWM 周期配置寄存器。 |
 | `i_position` | `reg_sedr_stpos0[22:0]` | 使用编码器解析器输出的单圈位置。 |
@@ -737,21 +737,21 @@ CPU 写寄存器地址为 `0x003B`：
 | --- | --- |
 | `[2:0]` | 通道 1 DI 选择。 |
 | `[5:3]` | 通道 2 DI 选择。 |
-| `[6]` | PWM 方向：0 使用原始 PWM 计数，1 使用周期减计数。 |
-| `[15:7]` | 保留。 |
+| `[15:6]` | 保留；不控制 PWM 方向。 |
 
-CPU 读地址从 `0x013C` 起映射；每个 17 位 PWM 值占两个 16 位寄存器，第二个寄存器仅使用 bit 0：
+CPU 读地址从 `0x013D` 起映射（`0x013C` 已用于 PSO 状态）；每个 17 位 PWM 值占两个
+16 位寄存器，第二个寄存器仅使用 bit 0：
 
 | 地址 | 读回内容 |
 | --- | --- |
-| `0x013C` / `0x013D` | `o_position_prev[15:0]` / `[22:16]`。 |
-| `0x013E` | `o_multiturn_prev`。 |
-| `0x013F` / `0x0140` | 通道 1 `o_tp_pwm_count1[15:0]` / `[16]`。 |
-| `0x0141` | 通道 1 `o_tp_period_count1`。 |
-| `0x0142` / `0x0143` | 通道 2 `o_tp_pwm_count2[15:0]` / `[16]`。 |
-| `0x0144` | 通道 2 `o_tp_period_count2`。 |
-| `0x0145` / `0x0146` | 当前 `o_pwm_abs_count[15:0]` / `[16]`。 |
-| `0x0147` | 当前 `o_pwm_period_count`。 |
+| `0x013D` / `0x013E` | `o_position_prev[15:0]` / `[22:16]`（高位补零）。 |
+| `0x013F` | `o_multiturn_prev`。 |
+| `0x0140` / `0x0141` | 通道 1 `o_tp_pwm_count1[15:0]` / `[16]`。 |
+| `0x0142` | 通道 1 `o_tp_period_count1`。 |
+| `0x0143` / `0x0144` | 通道 2 `o_tp_pwm_count2[15:0]` / `[16]`。 |
+| `0x0145` | 通道 2 `o_tp_period_count2`。 |
+| `0x0146` / `0x0147` | 当前 `o_pwm_abs_count[15:0]` / `[16]`。 |
+| `0x0148` | 当前 `o_pwm_period_count`。 |
 
 这些读地址仍为分次读取，不提供跨寄存器原子快照；读取时发生更新仍可能得到不同时间点的数据。
 

@@ -19,7 +19,12 @@
         "panel": "dedicated",
         "clear": true
       },
-      "problemMatcher": []
+      "problemMatcher": [],
+      "options": {
+        "statusbar": {
+          "hide": true
+        }
+      }
     },
     {
       "label": "awesome-copilot: stop MCP server",
@@ -39,7 +44,12 @@
         "panel": "dedicated",
         "clear": true
       },
-      "problemMatcher": []
+      "problemMatcher": [],
+            "options": {
+        "statusbar": {
+          "hide": true
+        }
+      },
     },
     {
       "label": "awesome-copilot: status",
