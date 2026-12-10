@@ -23,6 +23,6 @@
 	],
 	"settings": {
 		"workbench.colorTheme": "Tomorrow Night Blue",
-		"editor.formatOnSave": true
+		"editor.formatOnSave": false
 	}
 }
