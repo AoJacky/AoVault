@@ -32,7 +32,7 @@ FW-USM 1:
 ---
 ```
 FW-USM 2:
-1. 14 motor types测试——28d
+1. 15 motor types测试——28d
 2. MTP supported
 	a. MCU R/W E2PROM IF——8d
 	b. MTP data structure match task——solution need to be clarified  

@@ -18,7 +18,11 @@
 		{
 			"name": "Σ-7",
 			"path": "C:\\szy\\01_CodeSpace\\NewRepo\\Σ-7"
-		},
+		}
+		// {
+		// 	"name": "Mars_Servo_FPGA",
+		// 	"path": "C:\\szy\\01_CodeSpace\\E550\\Mars_Servo_FPGA"
+		// }
 
 	],
 	"settings": {
